@@ -1,7 +1,7 @@
 {
   "archiveTitle": "SOOZ ARCHIVE",
   "passwordHash": "fab2eab9e28a774aa23c4097968c7e25ab9d973d98112e249db0669166278c04",
-  "updatedAt": "2026-11-30T11:53:48.343Z",
+  "updatedAt": "2026-11-30T11:54:52.826Z",
   "cds": [
     {
       "id": "cd-1796039627712-0oe1",
@@ -23,7 +23,7 @@
         {
           "number": "2",
           "title": "작전명 청춘",
-          "duration": "",
+          "duration": "3:49",
           "rating": 4.5,
           "isFavorite": true
         }
