@@ -37,7 +37,6 @@
       --border-hairline: #e5e5ea;
     }
 
-    /* 전체 굴림체 강제 적용 */
     *, *::before, *::after, html, body, button, input, textarea, select, option {
       font-family: '굴림', 'Gulim', '새굴림', 'New Gulim', sans-serif !important;
     }
@@ -56,7 +55,6 @@
       letter-spacing: -0.01em;
     }
 
-    /* 네모난 박스 없이 투명 PNG/WebP CD가 배경 위에 떠 있는 듯한 입체 그림자 및 호버 효과 */
     .cd-disc-wrapper {
       position: relative;
       transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
@@ -80,14 +78,9 @@
       filter: drop-shadow(0 24px 30px rgba(29, 29, 31, 0.22)) drop-shadow(0 6px 12px rgba(29, 29, 31, 0.1));
     }
 
-    /* 상세 모달 내 디스크 회전 애니메이션 */
     @keyframes spinDisc {
-      from {
-        transform: rotate(0deg);
-      }
-      to {
-        transform: rotate(360deg);
-      }
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
     }
 
     .disc-spinning {
@@ -98,7 +91,6 @@
       filter: drop-shadow(0 22px 32px rgba(29, 29, 31, 0.2)) drop-shadow(0 6px 12px rgba(29, 29, 31, 0.1));
     }
 
-    /* Apple Music 스타일 미니멀 트랙리스트 행 */
     .track-row {
       transition: background-color 0.15s ease;
     }
@@ -107,7 +99,6 @@
       background-color: #f5f5f7;
     }
 
-    /* 투명 배경 확인용 체커보드 패턴 (업로드 미리보기) */
     .transparency-grid {
       background-color: #f4f4f6;
       background-image:
@@ -119,7 +110,6 @@
       background-position: 0 0, 0 8px, 8px -8px, -8px 0;
     }
 
-    /* 모달 등장 애니메이션 */
     .modal-backdrop {
       opacity: 0;
       pointer-events: none;
@@ -140,7 +130,6 @@
       transform: translateY(0) scale(1);
     }
 
-    /* 커스텀 스크롤바 */
     ::-webkit-scrollbar {
       width: 6px;
       height: 6px;
@@ -159,14 +148,11 @@
 </head>
 <body class="text-ink selection:bg-ink selection:text-paper">
 
-  <!-- ===================================================================== -->
-  <!-- 상단 헤더 (Header)                                                    -->
-  <!-- ===================================================================== -->
+  <!-- 상단 헤더 -->
   <header class="sticky top-0 z-30 bg-paper/90 backdrop-blur-md border-b border-hairline">
     <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
-      <!-- 아카이브 타이틀 영역 -->
       <div class="flex items-center gap-3 min-w-0">
-        <div class="w-8 h-8 rounded-full border border-ink/20 flex items-center justify-center shrink-0 bg-white shadow-2xs" aria-hidden="true">
+        <div class="w-8 h-8 rounded-full border border-ink/20 flex items-center justify-center shrink-0 bg-white shadow-sm" aria-hidden="true">
           <div class="w-2.5 h-2.5 rounded-full border border-ink/60 bg-paper"></div>
         </div>
         <div class="min-w-0">
@@ -179,8 +165,7 @@
         </div>
       </div>
 
-      <!-- 우측 관리자 잠금/해제 버튼 -->
-      <div class="flex items-center gap-2.5 shrink-0">
+      <div class="flex items-center gap-2 shrink-0">
         <span id="adminStatusBadge" class="hidden items-center gap-1.5 text-xs font-bold px-2.5 py-1 rounded-full bg-amber-500/10 text-amber-800 border border-amber-500/25">
           <span class="w-1.5 h-1.5 rounded-full bg-amber-600 animate-pulse"></span>
           편집 모드
@@ -190,7 +175,7 @@
           id="adminToggleBtn"
           type="button"
           onclick="handleAdminHeaderClick()"
-          class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full text-xs sm:text-sm font-bold border border-hairline bg-white hover:bg-stoneSoft text-ink transition-all shadow-2xs active:scale-[0.98]"
+          class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full text-xs sm:text-sm font-bold border border-hairline bg-white hover:bg-stoneSoft text-ink transition-all shadow-sm active:scale-[0.98]"
         >
           <span id="adminBtnIcon"></span>
           <span id="adminBtnText">관리자</span>
@@ -198,15 +183,14 @@
       </div>
     </div>
 
-    <!-- 관리자 전용 컨트롤 툴바 (잠금 해제 시에만 노출) -->
+    <!-- 관리자 전용 컨트롤 툴바 -->
     <div id="adminControlBar" class="hidden border-t border-hairline bg-stoneSoft/95">
       <div class="max-w-6xl mx-auto px-5 sm:px-8 py-2.5 flex flex-wrap items-center justify-between gap-2.5">
         <div class="flex flex-wrap items-center gap-2">
-          <!-- + 새 CD 추가 -->
           <button
             type="button"
             onclick="openFormModal()"
-            class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold bg-ink text-white hover:bg-ink/85 transition-colors shadow-2xs"
+            class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold bg-ink text-white hover:bg-ink/85 transition-colors shadow-sm"
           >
             <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
               <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
@@ -214,7 +198,19 @@
             새 CD 추가
           </button>
 
-          <!-- 기존 이미지 일괄 압축 및 분리 최적화 -->
+          <button
+            id="manualRefreshBtn"
+            type="button"
+            onclick="manualRefreshFromRemote()"
+            title="GitHub에서 최신 컬렉션 다시 불러오기"
+            class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold bg-white border border-hairline text-ink hover:bg-paper transition-colors"
+          >
+            <svg id="manualRefreshIcon" class="w-3.5 h-3.5 text-ink/80" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+            </svg>
+            <span>새로고침</span>
+          </button>
+
           <button
             type="button"
             id="batchCompressBtn"
@@ -228,7 +224,6 @@
             <span>기존 이미지 일괄 압축</span>
           </button>
 
-          <!-- GitHub 동기화 설정 + 라이브 상태 배지 -->
           <button
             type="button"
             onclick="openGithubModal()"
@@ -244,7 +239,6 @@
             </span>
           </button>
 
-          <!-- 사이트 설정 (제목/비밀번호) -->
           <button
             type="button"
             onclick="openSiteSettingsModal()"
@@ -253,7 +247,6 @@
             사이트 설정 (제목/비밀번호)
           </button>
 
-          <!-- JSON 백업 -->
           <button
             type="button"
             onclick="downloadCollectionJson()"
@@ -262,7 +255,6 @@
             JSON 백업
           </button>
 
-          <!-- JSON 복원 -->
           <label class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs bg-white border border-hairline text-ink hover:bg-paper transition-colors cursor-pointer">
             <span>JSON 복원</span>
             <input
@@ -274,7 +266,6 @@
           </label>
         </div>
 
-        <!-- 현재 data.json 및 스토리지 용량 상태 배지 -->
         <div id="storageStatsBadge" class="text-[11px] text-muted tabular-nums px-2.5 py-1 rounded-full bg-white/80 border border-hairline">
           IndexedDB 저장소 활성
         </div>
@@ -282,11 +273,8 @@
     </div>
   </header>
 
-  <!-- ===================================================================== -->
-  <!-- 메인 쇼케이스 영역                                                    -->
-  <!-- ===================================================================== -->
+  <!-- 메인 쇼케이스 영역 -->
   <main class="max-w-6xl mx-auto px-5 sm:px-8 pt-8 sm:pt-12 pb-24">
-    <!-- 전시관 안내 & 연도별/전체 보기 + 검색/정렬 컨트롤 -->
     <section class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 pb-8 sm:pb-12 border-b border-hairline">
       <div>
         <p class="text-xs tracking-widest uppercase text-muted mb-1.5">
@@ -300,9 +288,7 @@
         </p>
       </div>
 
-      <!-- 보기 방식(연도별/전체), 검색 및 정렬 -->
       <div class="flex flex-wrap items-center gap-2.5 w-full lg:w-auto">
-        <!-- 연도별 구분 / 전체 보기 토글 -->
         <div class="inline-flex items-center p-0.5 rounded-full bg-white border border-hairline shrink-0" role="group" aria-label="레이아웃 구분 방식">
           <button
             id="viewModeYearlyBtn"
@@ -351,13 +337,9 @@
       </div>
     </section>
 
-    <!-- CD 쇼케이스 영역 (연도별 그룹 또는 전체 그리드) -->
     <section aria-label="CD 컬렉션 목록" class="pt-10 sm:pt-14">
-      <div id="cdShowcaseContainer">
-        <!-- 자바스크립트로 연도별 또는 전체 CD 그리드 동적 렌더링 -->
-      </div>
+      <div id="cdShowcaseContainer"></div>
 
-      <!-- 검색 결과 없음 또는 빈 컬렉션 상태 -->
       <div id="emptyState" class="hidden py-20 text-center">
         <div class="w-16 h-16 mx-auto mb-4 rounded-full border border-hairline bg-white flex items-center justify-center text-muted">
           <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
@@ -381,7 +363,6 @@
     </section>
   </main>
 
-  <!-- 푸터 -->
   <footer class="border-t border-hairline py-8 text-center text-xs text-muted">
     <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-2">
       <p id="footerArchiveName">MY CD ARCHIVE &mdash; Personal Physical Media Gallery</p>
@@ -389,19 +370,16 @@
     </div>
   </footer>
 
-  <!-- ===================================================================== -->
-  <!-- 1. CD 상세 미리보기 모달 (Detail Preview Modal)                         -->
-  <!-- ===================================================================== -->
+  <!-- 1. CD 상세 미리보기 모달 -->
   <div
     id="detailModal"
-    class="modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-ink/45 backdrop-blur-xs"
+    class="modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-ink/45 backdrop-blur-sm"
     role="dialog"
     aria-modal="true"
     aria-labelledby="detailAlbumTitle"
     onclick="if(event.target === this) closeDetailModal()"
   >
     <div class="modal-panel relative w-full max-w-3xl bg-white border border-hairline rounded-3xl shadow-2xl overflow-hidden max-h-[92vh] flex flex-col">
-      <!-- 모달 상단 바 -->
       <div class="flex items-center justify-between px-6 py-4 border-b border-hairline bg-paper/80 shrink-0">
         <span class="text-[11px] font-bold tracking-widest uppercase text-muted">
           Disc Archive Note
@@ -418,11 +396,8 @@
         </button>
       </div>
 
-      <!-- 모달 본문 -->
       <div class="overflow-y-auto p-6 sm:p-8 space-y-7">
-        <!-- 상단 앨범 아트 & 메타데이터 -->
         <div class="grid grid-cols-1 md:grid-cols-12 gap-6 sm:gap-8 items-center">
-          <!-- 좌측 CD 아트워크 프리뷰 -->
           <div class="md:col-span-5 flex flex-col items-center">
             <div
               onclick="toggleDetailDiscSpin()"
@@ -450,7 +425,6 @@
             </button>
           </div>
 
-          <!-- 우측 메타데이터, 앨범 별점, 짧은 리뷰 -->
           <div class="md:col-span-7 flex flex-col">
             <div>
               <h3 id="detailAlbumTitle" class="text-xl sm:text-2xl font-bold tracking-tight text-ink leading-snug">
@@ -467,14 +441,12 @@
               </div>
             </div>
 
-            <!-- 앨범 전체 별점 표시 -->
             <div class="mt-3 flex items-center gap-2">
               <div id="detailStars" class="flex items-center gap-0.5 text-gold" aria-label="앨범 별점"></div>
               <span id="detailRatingScore" class="text-sm font-bold text-ink tabular-nums">5.0</span>
               <span class="text-xs text-muted">/ 5.0</span>
             </div>
 
-            <!-- 짧은 리뷰 -->
             <div class="mt-4">
               <h4 class="text-xs font-bold text-muted mb-1.5">짧은 리뷰</h4>
               <div class="p-4 rounded-2xl bg-paper border border-hairline">
@@ -486,7 +458,6 @@
           </div>
         </div>
 
-        <!-- 하단 추천곡 리스트 -->
         <div class="pt-2">
           <div class="flex flex-wrap items-center justify-between gap-2 pb-3">
             <div class="flex items-center gap-2">
@@ -494,7 +465,6 @@
               <span id="detailTrackCountBadge" class="text-xs text-muted tabular-nums">0곡</span>
             </div>
 
-            <!-- 트랙 내부 정렬 컨트롤 -->
             <div class="flex items-center gap-1.5">
               <label for="detailTrackSortSelect" class="text-xs text-muted">트랙 정렬:</label>
               <select
@@ -510,14 +480,11 @@
           </div>
 
           <div class="border-t border-hairline">
-            <div id="detailTrackList">
-              <!-- 자바스크립트로 트랙 행 동적 렌더링 -->
-            </div>
+            <div id="detailTrackList"></div>
           </div>
         </div>
       </div>
 
-      <!-- 관리자 모드일 때만 보이는 편집/삭제 하단 바 -->
       <div id="detailAdminActions" class="hidden px-6 py-3.5 bg-paper border-t border-hairline flex items-center justify-between gap-3 shrink-0">
         <button
           type="button"
@@ -544,12 +511,10 @@
     </div>
   </div>
 
-  <!-- ===================================================================== -->
-  <!-- 2. CD 추가 / 수정 모달 (Admin Add/Edit Modal)                          -->
-  <!-- ===================================================================== -->
+  <!-- 2. CD 추가 / 수정 모달 -->
   <div
     id="formModal"
-    class="modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-ink/45 backdrop-blur-xs"
+    class="modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-ink/45 backdrop-blur-sm"
     role="dialog"
     aria-modal="true"
     aria-labelledby="formModalTitle"
@@ -573,14 +538,12 @@
       <form id="cdForm" onsubmit="handleCdFormSubmit(event)" class="overflow-y-auto p-6 space-y-5">
         <input type="hidden" id="editCdId" value="" />
 
-        <!-- CD PNG/WebP 이미지 업로드 및 자동 압축 섹션 -->
         <div class="p-4 rounded-2xl bg-white border border-hairline">
           <label class="block text-xs font-bold text-ink mb-2.5">
             CD 이미지 (배경 투명 PNG/WebP 권장 &middot; 420x420 고효율 투명 WebP 자동 압축)
           </label>
 
           <div class="flex flex-col sm:flex-row items-center gap-4">
-            <!-- 미리보기 박스 -->
             <div class="w-28 h-28 rounded-2xl transparency-grid border border-hairline flex items-center justify-center p-2.5 shrink-0">
               <img
                 id="formImagePreview"
@@ -601,6 +564,7 @@
                     id="cdFileInput"
                     type="file"
                     accept="image/png,image/jpeg,image/webp,image/svg+xml"
+                    onclick="this.value = ''"
                     onchange="handleImageFileUpload(event)"
                     class="hidden"
                   />
@@ -636,11 +600,8 @@
                 </button>
               </div>
 
-              <!-- 자동 압축 용량 안내 배지 -->
-              <div id="imageCompressionInfo" class="hidden text-[11px] font-bold text-emerald-800 bg-emerald-50 border border-emerald-200/80 rounded-xl px-3 py-1.5">
-              </div>
+              <div id="imageCompressionInfo" class="hidden text-[11px] font-bold text-emerald-800 bg-emerald-50 border border-emerald-200/80 rounded-xl px-3 py-1.5"></div>
 
-              <!-- 사각형 앨범 커버를 원형 CD로 자동 자르기 옵션 -->
               <label class="inline-flex items-center gap-2 text-xs text-muted cursor-pointer select-none">
                 <input
                   id="autoCircularMaskCheckbox"
@@ -664,7 +625,6 @@
           </div>
         </div>
 
-        <!-- 앨범명 & 아티스트 -->
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
             <label for="cdTitleInput" class="block text-xs font-bold text-ink mb-1.5">
@@ -693,7 +653,6 @@
           </div>
         </div>
 
-        <!-- 발매일 (YYYY-MM-DD) & 구매한 날짜 년/월 (YYYY-MM) -->
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
             <label for="cdReleaseDateInput" class="block text-xs font-bold text-ink mb-1.5">
@@ -719,12 +678,9 @@
           </div>
         </div>
 
-        <!-- 앨범 전체 별점 -->
         <div>
           <div class="flex items-center justify-between mb-1.5">
-            <label for="cdRatingRange" class="text-xs font-bold text-ink">
-              전체 별점
-            </label>
+            <label for="cdRatingRange" class="text-xs font-bold text-ink">전체 별점</label>
             <div class="flex items-center gap-1.5">
               <div id="formStarPreview" class="flex items-center gap-0.5 text-gold"></div>
               <span id="formRatingValue" class="text-xs sm:text-sm font-bold text-ink tabular-nums">5.0</span>
@@ -745,11 +701,8 @@
           </div>
         </div>
 
-        <!-- 짧은 리뷰 -->
         <div>
-          <label for="cdReviewInput" class="block text-xs font-bold text-ink mb-1.5">
-            짧은 리뷰
-          </label>
+          <label for="cdReviewInput" class="block text-xs font-bold text-ink mb-1.5">짧은 리뷰</label>
           <textarea
             id="cdReviewInput"
             rows="2"
@@ -758,7 +711,6 @@
           ></textarea>
         </div>
 
-        <!-- 추천곡 편집기 -->
         <div class="p-4 rounded-2xl bg-white border border-hairline space-y-3">
           <div class="flex flex-wrap items-center justify-between gap-2">
             <div>
@@ -786,7 +738,6 @@
             </div>
           </div>
 
-          <!-- 여러 트랙 한 번에 붙여넣기 서랍 -->
           <div id="bulkPasteDrawer" class="hidden p-3 rounded-xl bg-paper border border-hairline space-y-2">
             <p class="text-[11px] text-muted leading-relaxed">
               한 줄에 한 곡씩 붙여넣으면 트랙번호(예: 3, 1-1, 2-3), 제목, 재생 시간이 자동으로 입력됩니다.<br />
@@ -823,13 +774,9 @@
             </div>
           </div>
 
-          <!-- 트랙 입력 행 컨테이너 -->
-          <div id="formTrackListContainer" class="space-y-2 max-h-60 overflow-y-auto pr-1">
-            <!-- JS에서 동적으로 트랙 행 렌더링 -->
-          </div>
+          <div id="formTrackListContainer" class="space-y-2 max-h-60 overflow-y-auto pr-1"></div>
         </div>
 
-        <!-- 저장/취소 버튼 -->
         <div class="pt-2 flex items-center justify-end gap-2.5 border-t border-hairline">
           <button
             type="button"
@@ -840,7 +787,7 @@
           </button>
           <button
             type="submit"
-            class="px-5 py-2.5 rounded-full text-xs font-bold bg-ink text-white hover:bg-ink/85 transition-colors shadow-xs"
+            class="px-5 py-2.5 rounded-full text-xs font-bold bg-ink text-white hover:bg-ink/85 transition-colors shadow-sm"
           >
             저장하기
           </button>
@@ -849,12 +796,10 @@
     </div>
   </div>
 
-  <!-- ===================================================================== -->
-  <!-- 3. GitHub 동기화 설정 모달 (GitHub Direct Repository Sync Modal)       -->
-  <!-- ===================================================================== -->
+  <!-- 3. GitHub 동기화 설정 모달 -->
   <div
     id="githubModal"
-    class="modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-4 bg-ink/45 backdrop-blur-xs"
+    class="modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-4 bg-ink/45 backdrop-blur-sm"
     role="dialog"
     aria-modal="true"
     aria-labelledby="githubModalTitle"
@@ -882,7 +827,7 @@
 
       <div class="overflow-y-auto p-6 space-y-4">
         <div class="p-3.5 rounded-2xl bg-white border border-hairline text-xs text-muted leading-relaxed">
-          저장 시 이미지는 <strong class="text-ink">images/</strong> 폴더의 개별 WebP 파일로 자동 분리 업로드되고, <strong class="text-ink">data.json</strong>에는 텍스트 메타데이터만 경량 저장되어 컬렉션이 수백 장으로 늘어나도 빠르고 가볍게 동기화됩니다.
+          저장 시 이미지는 <strong class="text-ink">images/</strong> 폴더의 개별 WebP 파일로 자동 분리 업로드되고, <strong class="text-ink">data.json</strong>에는 텍스트 메타데이터만 경량 저장됩니다. 아래 <strong class="text-ink">[저장소 주소가 연결된 HTML 다운로드]</strong>로 받은 파일을 쓰면 다른 기기에서도 즉시 최신 커버를 내려받습니다.
         </div>
 
         <form id="githubSyncForm" onsubmit="handleGithubConnectAndSave(event)" class="space-y-3.5">
@@ -895,7 +840,7 @@
                 id="ghOwnerInput"
                 type="text"
                 required
-                onblur="this.value = this.value.trim()"
+                onblur="normalizeGithubRepoInputs()"
                 placeholder="예: gildong-hong"
                 class="w-full px-3.5 py-2 text-xs sm:text-sm bg-white border border-hairline rounded-xl text-ink focus:outline-none focus:border-ink/50"
               />
@@ -909,7 +854,7 @@
                 id="ghRepoInput"
                 type="text"
                 required
-                onblur="this.value = this.value.trim()"
+                onblur="normalizeGithubRepoInputs()"
                 placeholder="예: my-cd-archive"
                 class="w-full px-3.5 py-2 text-xs sm:text-sm bg-white border border-hairline rounded-xl text-ink focus:outline-none focus:border-ink/50"
               />
@@ -956,21 +901,19 @@
 
           <p id="githubModalStatusMsg" class="hidden text-xs p-3 rounded-xl border leading-relaxed"></p>
 
-          <!-- 연결 확인 및 저장 버튼 -->
           <div class="pt-1">
             <button
               type="submit"
               id="ghConnectBtn"
-              class="w-full py-2.5 px-4 rounded-full text-xs font-bold bg-ink text-white hover:bg-ink/85 transition-colors shadow-xs"
+              class="w-full py-2.5 px-4 rounded-full text-xs font-bold bg-ink text-white hover:bg-ink/85 transition-colors shadow-sm"
             >
               연결 확인 및 저장
             </button>
           </div>
         </form>
 
-        <!-- 수동 동기화 (Push / Pull) 및 연결 해제 버튼 -->
         <div class="pt-3 border-t border-hairline space-y-2.5">
-          <p class="text-[11px] font-bold text-muted">수동 동기화 및 연결 관리</p>
+          <p class="text-[11px] font-bold text-muted">수동 동기화 및 다른 기기 연동</p>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
             <button
               type="button"
@@ -988,7 +931,16 @@
             </button>
           </div>
 
-          <div class="flex justify-end pt-1">
+          <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+            <button
+              type="button"
+              onclick="downloadConfiguredHtmlFile()"
+              class="px-3.5 py-1.5 rounded-full text-[11px] font-bold bg-stoneSoft hover:bg-hairline text-ink transition-colors"
+              title="토큰은 제외하고 저장소 주소만 내장한 index.html을 다운로드합니다. 다른 기기에서 열거나 저장소에 올리면 모든 뷰어가 자동 동기화됩니다."
+            >
+              저장소 주소가 연결된 HTML 다운로드
+            </button>
+
             <button
               type="button"
               onclick="disconnectGithubSync()"
@@ -1002,12 +954,10 @@
     </div>
   </div>
 
-  <!-- ===================================================================== -->
-  <!-- 4. 관리자 비밀번호 인증 모달 (Admin Login Modal)                      -->
-  <!-- ===================================================================== -->
+  <!-- 4. 관리자 비밀번호 인증 모달 -->
   <div
     id="passwordModal"
-    class="modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-4 bg-ink/45 backdrop-blur-xs"
+    class="modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-4 bg-ink/45 backdrop-blur-sm"
     role="dialog"
     aria-modal="true"
     aria-labelledby="passwordModalTitle"
@@ -1074,12 +1024,10 @@
     </div>
   </div>
 
-  <!-- ===================================================================== -->
-  <!-- 5. 사이트 설정 모달 (아카이브 제목 & 관리자 비밀번호 변경)            -->
-  <!-- ===================================================================== -->
+  <!-- 5. 사이트 설정 모달 -->
   <div
     id="siteSettingsModal"
-    class="modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-4 bg-ink/45 backdrop-blur-xs"
+    class="modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-4 bg-ink/45 backdrop-blur-sm"
     role="dialog"
     aria-modal="true"
     onclick="if(event.target === this) closeSiteSettingsModal()"
@@ -1099,7 +1047,6 @@
         </button>
       </div>
 
-      <!-- 전시관 이름 변경 -->
       <form onsubmit="handleTitleSubmit(event)" class="p-4 rounded-2xl bg-white border border-hairline space-y-3">
         <div>
           <label for="siteTitleInput" class="block text-xs font-bold text-ink mb-1">
@@ -1124,7 +1071,6 @@
         </div>
       </form>
 
-      <!-- 관리자 비밀번호 변경 (SHA-256 해시로만 저장) -->
       <form onsubmit="handlePasswordChangeSubmit(event)" class="p-4 rounded-2xl bg-white border border-hairline space-y-3">
         <div>
           <h4 class="text-xs font-bold text-ink">관리자 비밀번호 변경</h4>
@@ -1169,12 +1115,10 @@
     </div>
   </div>
 
-  <!-- ===================================================================== -->
-  <!-- 6. 커스텀 삭제 확인 모달 (Custom Confirm Modal - alert/confirm 대체)    -->
-  <!-- ===================================================================== -->
+  <!-- 6. 커스텀 삭제 확인 모달 -->
   <div
     id="confirmModal"
-    class="modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-4 bg-ink/45 backdrop-blur-xs"
+    class="modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-4 bg-ink/45 backdrop-blur-sm"
     role="dialog"
     aria-modal="true"
   >
@@ -1211,19 +1155,25 @@
 
   <script>
     /* =========================================================================
-       1. 스토리지 키, IndexedDB 대용량 저장소 및 전역 상태
+1. 공개 GitHub 저장소 설정, 스토리지 키 및 IndexedDB 대용량 저장소
     ========================================================================= */
+    const DEFAULT_GITHUB_REPO = {
+      owner: '',
+      repo: '',
+      branch: 'main',
+    };
+
     const STORAGE_KEYS = {
       LEGACY_CDS: 'my_cd_archive_items_v3',
       PASSWORD_HASH: 'my_cd_archive_pw_hash_v1',
       SITE_TITLE: 'my_cd_archive_title_v1',
       GITHUB_CONFIG: 'my_cd_archive_github_cfg_v1',
+      PUBLIC_REPO_CACHE: 'my_cd_archive_public_repo_v1',
       HAS_USER_EDITED: 'my_cd_archive_user_edited_v1',
     };
 
     const DEFAULT_PASSWORD_HASH = '03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4';
 
-    // 브라우저 localStorage(5MB UTF-16 한계)를 대체하는 대용량 IndexedDB 래퍼
     const ArchiveDB = {
       dbName: 'my_cd_archive_db_v1',
       storeName: 'kv',
@@ -1275,20 +1225,46 @@
     };
 
     let cdCollection = [];
-    let localImageCache = {}; // { [cdId]: "data:image/..." } 오프라인·로컬·백업용 이미지 캐시
+    let localImageCache = {};
     let isAdminUnlocked = false;
     let shelfViewMode = 'yearly';
     let activeDetailCdId = null;
     let detailTrackSortBy = 'number';
     let isDetailSpinning = false;
     let lastUploadedRawFile = null;
-    let formOriginalImageSrc = ''; // 픽셀화·원형 자르기 전 원본 이미지 소스 보관
+    let formOriginalImageSrc = '';
     let isFormImagePixelated = false;
     let formTracksState = [];
     let githubSyncState = 'idle';
+    let lastRemoteSyncAt = 0;
+    let resolvedRemoteCommitSha = '';
+    let isGithubPushing = false;
+
+    function getCachedDataUrl(cdId, expectedPath = null) {
+      const entry = localImageCache[cdId];
+      if (!entry) return '';
+      if (typeof entry === 'string') {
+        return entry.startsWith('data:') ? entry : '';
+      }
+      if (entry && typeof entry === 'object' && typeof entry.dataUrl === 'string') {
+        if (expectedPath && entry.path && entry.path !== expectedPath) {
+          return '';
+        }
+        return entry.dataUrl.startsWith('data:') ? entry.dataUrl : '';
+      }
+      return '';
+    }
+
+    function setCachedDataUrl(cdId, dataUrl, path = '') {
+      if (!cdId || !dataUrl || !dataUrl.startsWith('data:')) return;
+      localImageCache[cdId] = {
+        path: path || '',
+        dataUrl,
+      };
+    }
 
     /* =========================================================================
-       2. SHA-256 해시 및 UTF-8 안전 Base64 유틸리티
+2. SHA-256 해시 및 UTF-8 안전 Base64 유틸리티
     ========================================================================= */
     function sha256Fallback(ascii) {
       function rightRotate(value, amount) {
@@ -1373,9 +1349,7 @@
           const hashBuffer = await window.crypto.subtle.digest('SHA-256', msgBuffer);
           const hashArray = Array.from(new Uint8Array(hashBuffer));
           return hashArray.map((b) => b.toString(16).padStart(2, '0')).join('');
-        } catch (err) {
-          // 폴백 사용
-        }
+        } catch (err) {}
       }
       let utf8Binary = '';
       for (let i = 0; i < msgBuffer.length; i++) {
@@ -1421,7 +1395,7 @@
     }
 
     /* =========================================================================
-       3. 트랙번호 파싱, 자연 정렬 및 멀티 디스크(1-1, 2-1) 판별 헬퍼
+3. 트랙번호 파싱, 자연 정렬 및 멀티 디스크(1-1, 2-1) 판별 헬퍼
     ========================================================================= */
     function normalizeTrackNumber(rawNumber, fallbackIndex = 0) {
       if (rawNumber !== undefined && rawNumber !== null && String(rawNumber).trim() !== '') {
@@ -1481,7 +1455,7 @@
     }
 
     /* =========================================================================
-       4. HTML5 <canvas> 기반 투명 배경 원형 CD WebP 생성기
+4. HTML5 <canvas> 기반 투명 배경 원형 CD WebP 생성기
     ========================================================================= */
     function createSampleDiscDataUrl({
       baseColor = '#27272a',
@@ -1657,7 +1631,7 @@
     }
 
     /* =========================================================================
-       5. UI 렌더링 헬퍼 & 이미지 캐시/폴백 해석기
+5. UI 렌더링 헬퍼 & 다중 기기 원격 저장소·이미지 해석기
     ========================================================================= */
     function renderStarIconsHtml(rating, sizeClass = 'w-3.5 h-3.5') {
       const val = Math.max(0, Math.min(5, Number(rating) || 0));
@@ -1713,67 +1687,213 @@
       return match ? match[1] : '연도 미상';
     }
 
-    // 표시용 이미지 경로 해석 (file:// 환경이나 캐시 우선 지원)
-    function resolveCdImageSrc(cd) {
-      if (!cd) return createSampleDiscDataUrl({ labelTitle: 'NO IMAGE' });
-      const img = String(cd.image || '');
-      if (img.startsWith('data:') || img.startsWith('http://') || img.startsWith('https://')) {
-        return img;
-      }
-      // file:// 로컬 HTML 실행 중이면 IndexedDB 캐시를 즉시 사용
-      if (window.location.protocol === 'file:' && localImageCache[cd.id]) {
-        return localImageCache[cd.id];
-      }
-      return img || localImageCache[cd.id] || createSampleDiscDataUrl({ labelTitle: 'NO IMAGE' });
+    function captureRepoFromUrlQuery() {
+      try {
+        const params = new URLSearchParams(window.location.search || '');
+        const repoParam = (params.get('repo') || '').trim();
+        const ownerParam = (params.get('owner') || '').trim();
+        const branchParam = (params.get('branch') || 'main').trim() || 'main';
+        if (repoParam && repoParam.includes('/')) {
+          const [o, r] = repoParam.split('/');
+          if (o && r) {
+            localStorage.setItem(
+              STORAGE_KEYS.PUBLIC_REPO_CACHE,
+              JSON.stringify({ owner: o.trim(), repo: r.trim(), branch: branchParam })
+            );
+          }
+        } else if (ownerParam && repoParam) {
+          localStorage.setItem(
+            STORAGE_KEYS.PUBLIC_REPO_CACHE,
+            JSON.stringify({ owner: ownerParam, repo: repoParam, branch: branchParam })
+          );
+        }
+      } catch (e) {}
     }
 
-    // 상대 경로(./images/...) 로드 실패 시 IndexedDB 캐시 또는 GitHub API로 자동 복구
-    async function handleCdImageError(imgEl, cdId) {
-      if (!imgEl || imgEl.dataset.fallbackAttempted === '1') {
-        if (imgEl) {
-          imgEl.onerror = null;
-          imgEl.src = createSampleDiscDataUrl({ labelTitle: 'NO IMAGE' });
+    function getEffectiveRepoInfo() {
+      const savedCfg = getGithubConfig();
+      if (savedCfg) {
+        return savedCfg;
+      }
+      if (DEFAULT_GITHUB_REPO.owner && DEFAULT_GITHUB_REPO.repo) {
+        return {
+          owner: String(DEFAULT_GITHUB_REPO.owner).trim(),
+          repo: String(DEFAULT_GITHUB_REPO.repo).trim(),
+          branch: String(DEFAULT_GITHUB_REPO.branch || 'main').trim() || 'main',
+          token: '',
+        };
+      }
+      try {
+        const cachedPub = JSON.parse(localStorage.getItem(STORAGE_KEYS.PUBLIC_REPO_CACHE) || 'null');
+        if (cachedPub && cachedPub.owner && cachedPub.repo) {
+          return {
+            owner: String(cachedPub.owner).trim(),
+            repo: String(cachedPub.repo).trim(),
+            branch: String(cachedPub.branch || 'main').trim() || 'main',
+            token: '',
+          };
         }
-        return;
-      }
-      imgEl.dataset.fallbackAttempted = '1';
+      } catch (e) {}
+      try {
+        const host = window.location.hostname || '';
+        if (host.endsWith('.github.io')) {
+          const owner = host.replace(/\.github\.io$/i, '');
+          const segments = (window.location.pathname || '').split('/').filter(Boolean);
+          const firstSeg = segments[0] && !segments[0].includes('.') ? segments[0] : '';
+          const repo = firstSeg || `${owner}.github.io`;
+          return {
+            owner,
+            repo,
+            branch: 'main',
+            token: '',
+          };
+        }
+      } catch (e) {}
+      return null;
+    }
 
-      if (localImageCache[cdId]) {
-        imgEl.src = localImageCache[cdId];
-        return;
-      }
+    function buildRawGithubFileUrl(repoInfo, relPath, refOverride = '') {
+      if (!repoInfo || !repoInfo.owner || !repoInfo.repo) return '';
+      const cleanPath = String(relPath || '')
+        .replace(/^\.?\//, '')
+        .split('/')
+        .map((part) => encodeURIComponent(part))
+        .join('/');
+      const owner = encodeURIComponent(repoInfo.owner);
+      const repo = encodeURIComponent(repoInfo.repo);
+      const ref = encodeURIComponent(refOverride || resolvedRemoteCommitSha || repoInfo.branch || 'main');
+      return `https://raw.githubusercontent.com/${owner}/${repo}/${ref}/${cleanPath}`;
+    }
 
-      const cd = cdCollection.find((item) => item.id === cdId);
+    async function fetchGithubImageAsDataUrl(relPath, cdId = '') {
+      const cleanPath = String(relPath || '').replace(/^\.?\//, '');
       const cfg = getGithubConfig();
-      if (cd && cfg && typeof cd.image === 'string' && cd.image.includes('images/')) {
+      const repoInfo = cfg || getEffectiveRepoInfo();
+
+      if (cfg && cfg.token && cleanPath.includes('images/')) {
         try {
-          const cleanPath = cd.image.replace(/^\.?\//, '');
           const owner = encodeURIComponent(cfg.owner);
           const repo = encodeURIComponent(cfg.repo);
           const branch = encodeURIComponent(cfg.branch || 'main');
-          const url = `https://api.github.com/repos/${owner}/${repo}/contents/${cleanPath}?ref=${branch}`;
+          const url = `https://api.github.com/repos/${owner}/${repo}/contents/${cleanPath}?ref=${branch}&t=${Date.now()}`;
           const res = await fetch(url, {
+            cache: 'no-store',
             headers: {
               Authorization: `Bearer ${cfg.token}`,
               Accept: 'application/vnd.github.raw',
             },
           });
           if (res.ok) {
-            const blob = await res.blob();
+            const buffer = await res.arrayBuffer();
+            const mimeType = cleanPath.toLowerCase().endsWith('.png') ? 'image/png' : 'image/webp';
+            const typedBlob = new Blob([buffer], { type: mimeType });
             const dataUrl = await new Promise((resolve) => {
               const reader = new FileReader();
               reader.onload = () => resolve(reader.result);
-              reader.readAsDataURL(blob);
+              reader.onerror = () => resolve('');
+              reader.readAsDataURL(typedBlob);
             });
-            if (typeof dataUrl === 'string' && dataUrl.startsWith('data:')) {
-              localImageCache[cdId] = dataUrl;
-              ArchiveDB.set('imageCache', localImageCache).catch(() => {});
-              imgEl.src = dataUrl;
-              return;
+            if (typeof dataUrl === 'string' && dataUrl.startsWith('data:image/')) {
+              if (cdId) {
+                setCachedDataUrl(cdId, dataUrl, relPath);
+                ArchiveDB.set('imageCache', localImageCache).catch(() => {});
+              }
+              return dataUrl;
             }
           }
-        } catch (err) {
-          // 폴백 진행
+        } catch (err) {}
+      }
+
+      if (repoInfo && cleanPath.includes('images/')) {
+        const branchesToTry = [resolvedRemoteCommitSha || repoInfo.branch || 'main'];
+        if (branchesToTry[0] !== 'master' && !resolvedRemoteCommitSha) {
+          branchesToTry.push('master');
+        }
+        for (const br of branchesToTry) {
+          try {
+            const rawUrl = `${buildRawGithubFileUrl(repoInfo, cleanPath, br)}?t=${Date.now()}`;
+            const res = await fetch(rawUrl, { mode: 'cors', cache: 'no-store' });
+            if (res.ok) {
+              const blob = await res.blob();
+              const dataUrl = await new Promise((resolve) => {
+                const reader = new FileReader();
+                reader.onload = () => resolve(reader.result);
+                reader.onerror = () => resolve('');
+                reader.readAsDataURL(blob);
+              });
+              if (typeof dataUrl === 'string' && dataUrl.startsWith('data:image/')) {
+                if (cdId) {
+                  setCachedDataUrl(cdId, dataUrl, relPath);
+                  ArchiveDB.set('imageCache', localImageCache).catch(() => {});
+                }
+                return dataUrl;
+              }
+            }
+          } catch (err) {}
+        }
+      }
+
+      return '';
+    }
+
+    function normalizeImgKey(s) {
+      return String(s).startsWith('data:') ? `data:${String(s).length}` : String(s);
+    }
+
+    function getImageCandidates(cd) {
+      const img = String((cd && cd.image) || '').trim();
+      if (!img) return [];
+      if (img.startsWith('data:') || /^https?:\/\//i.test(img)) return [img];
+
+      const cleanPath = img.replace(/^\.?\//, '');
+      const list = [];
+
+      const cached = getCachedDataUrl(cd.id, img);
+      if (cached) list.push(cached);
+
+      // 같은 사이트(Pages)
+      if (/^https?:$/.test(location.protocol)) list.push(`./${cleanPath}`);
+
+      const repoInfo = getEffectiveRepoInfo();
+      if (repoInfo && repoInfo.owner && repoInfo.repo) {
+        const br = repoInfo.branch || 'main';
+        list.push(buildRawGithubFileUrl(repoInfo, cleanPath));        // 커밋 SHA 또는 브랜치
+        list.push(buildRawGithubFileUrl(repoInfo, cleanPath, br));    // 브랜치
+        list.push(
+          `https://cdn.jsdelivr.net/gh/${encodeURIComponent(repoInfo.owner)}/${encodeURIComponent(repoInfo.repo)}@${encodeURIComponent(br)}/${cleanPath}`
+        );
+      }
+      return [...new Set(list.filter(Boolean))];
+    }
+
+    function resolveCdImageSrc(cd) {
+      const candidates = getImageCandidates(cd);
+      return candidates[0] || createSampleDiscDataUrl({ labelTitle: 'NO IMAGE' });
+    }
+
+    async function handleCdImageError(imgEl, cdId) {
+      if (!imgEl) return;
+      const cd = cdCollection.find((item) => item.id === cdId);
+
+      let tried = [];
+      try { tried = JSON.parse(imgEl.dataset.tried || '[]'); } catch (e) {}
+      const cur = normalizeImgKey(imgEl.getAttribute('src') || '');
+      if (cur && !tried.includes(cur)) tried.push(cur);
+
+      const next = cd ? getImageCandidates(cd).find((c) => !tried.includes(normalizeImgKey(c))) : null;
+      if (next) {
+        imgEl.dataset.tried = JSON.stringify(tried);
+        imgEl.src = next;
+        return;
+      }
+
+      if (cd && !tried.includes('api') && String(cd.image || '').includes('images/')) {
+        tried.push('api');
+        imgEl.dataset.tried = JSON.stringify(tried);
+        const dataUrl = await fetchGithubImageAsDataUrl(cd.image, cd.id);
+        if (dataUrl) {
+          imgEl.src = dataUrl;
+          return;
         }
       }
 
@@ -1782,8 +1902,51 @@
     }
 
     /* =========================================================================
-       6. IndexedDB 데이터 로드/저장 및 용량 통계 갱신
+6. IndexedDB 데이터 로드/저장 및 용량 통계 갱신
     ========================================================================= */
+    const SYNC_KEYS = {
+      DIRTY: 'my_cd_archive_dirty_v1',
+      STAMP: 'my_cd_archive_remote_stamp_v1',
+    };
+    function markDirty() { try { localStorage.setItem(SYNC_KEYS.DIRTY, '1'); } catch (e) {} }
+    function clearDirty() { try { localStorage.removeItem(SYNC_KEYS.DIRTY); } catch (e) {} }
+    function isDirty() { try { return localStorage.getItem(SYNC_KEYS.DIRTY) === '1'; } catch (e) { return false; } }
+    function getRemoteStamp() { try { return localStorage.getItem(SYNC_KEYS.STAMP) || ''; } catch (e) { return ''; } }
+    function setRemoteStamp(v) { try { if (v) localStorage.setItem(SYNC_KEYS.STAMP, String(v)); } catch (e) {} }
+
+    async function fetchWithTimeout(url, options = {}, ms = 8000) {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), ms);
+      try {
+        return await fetch(url, { ...options, signal: ctrl.signal });
+      } finally {
+        clearTimeout(timer);
+      }
+    }
+
+    async function fetchJsonCandidate(url, options = {}) {
+      const res = await fetchWithTimeout(url, { cache: 'no-store', ...options });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const parsed = JSON.parse(await res.text());
+      if (!parsed || !Array.isArray(parsed.cds)) throw new Error('invalid data.json');
+      return parsed;
+    }
+
+    async function fetchRetry(url, options, tries = 3) {
+      let lastErr;
+      for (let i = 0; i < tries; i++) {
+        try {
+          const res = await fetch(url, options);
+          if (res.status < 500 && res.status !== 409 && res.status !== 429) return res;
+          lastErr = new Error(`HTTP ${res.status}`);
+        } catch (e) {
+          lastErr = e;
+        }
+        await new Promise((r) => setTimeout(r, 600 * (i + 1)));
+      }
+      throw lastErr;
+    }
+
     function updateStorageStatsBadge() {
       const badge = document.getElementById('storageStatsBadge');
       if (!badge) return;
@@ -1812,7 +1975,6 @@
         const storedCds = await ArchiveDB.get('cds');
         if (Array.isArray(storedCds)) {
           cdCollection = storedCds;
-          // 남아 있을 수 있는 구형 localStorage 대용량 데이터 정리
           try {
             localStorage.removeItem(STORAGE_KEYS.LEGACY_CDS);
           } catch (e) {}
@@ -1820,7 +1982,6 @@
           return;
         }
 
-        // 기존 localStorage 데이터(2.74MB 등)가 있으면 IndexedDB로 자동 이전
         const legacyRaw = localStorage.getItem(STORAGE_KEYS.LEGACY_CDS);
         if (legacyRaw) {
           const parsed = JSON.parse(legacyRaw);
@@ -1828,7 +1989,7 @@
             cdCollection = parsed;
             parsed.forEach((cd) => {
               if (cd && cd.id && typeof cd.image === 'string' && cd.image.startsWith('data:image/')) {
-                localImageCache[cd.id] = cd.image;
+                setCachedDataUrl(cd.id, cd.image, '');
               }
             });
             await saveCdsToStorage({ markEdited: false });
@@ -1837,14 +1998,13 @@
             return;
           }
         }
-      } catch (err) {
-        // 초기화 진행
-      }
+      } catch (err) {}
 
+      if (getEffectiveRepoInfo()) { cdCollection = []; return; }
       cdCollection = getInitialSampleCds();
       cdCollection.forEach((cd) => {
         if (cd.image && cd.image.startsWith('data:image/')) {
-          localImageCache[cd.id] = cd.image;
+          setCachedDataUrl(cd.id, cd.image, '');
         }
       });
       await saveCdsToStorage({ markEdited: false });
@@ -1853,7 +2013,7 @@
     async function saveCdsToStorage({ markEdited = true } = {}) {
       cdCollection.forEach((cd) => {
         if (cd && cd.id && typeof cd.image === 'string' && cd.image.startsWith('data:image/')) {
-          localImageCache[cd.id] = cd.image;
+          setCachedDataUrl(cd.id, cd.image, '');
         }
       });
 
@@ -1868,6 +2028,7 @@
       }
 
       if (markEdited) {
+        markDirty();
         try {
           localStorage.setItem(STORAGE_KEYS.HAS_USER_EDITED, '1');
         } catch (e) {}
@@ -1888,7 +2049,7 @@
       if (footerEl) footerEl.textContent = `${safeTitle} — Personal Physical Media Gallery`;
     }
 
-    async function applyLoadedPayload(payload, { markEdited = true } = {}) {
+    async function applyLoadedPayload(payload, { markEdited = false } = {}) {
       if (!payload || typeof payload !== 'object') return;
       if (Array.isArray(payload.cds)) {
         cdCollection = payload.cds;
@@ -1905,35 +2066,147 @@
       renderCdGrid();
     }
 
-    async function loadInitialRemoteData() {
+    async function fetchPublicRemoteDataJson(repoInfo) {
+      if (!repoInfo || !repoInfo.owner || !repoInfo.repo) return null;
+
+      const owner = encodeURIComponent(repoInfo.owner);
+      const repo = encodeURIComponent(repoInfo.repo);
+      const primary = repoInfo.branch || 'main';
+      const branches = primary === 'main' ? ['main', 'master'] : [primary, 'main'];
+      const t = Date.now();
+      const jobs = [];
+
+      // (a) 같은 사이트(GitHub Pages)의 data.json
+      if (/^https?:$/.test(location.protocol)) {
+        jobs.push(fetchJsonCandidate(`./data.json?t=${t}`).then((data) => ({ data, sha: '' })));
+      }
+
+      // (b) raw 브랜치 직접
+      branches.forEach((b) => {
+        jobs.push(
+          fetchJsonCandidate(
+            `https://raw.githubusercontent.com/${owner}/${repo}/${encodeURIComponent(b)}/data.json?t=${t}`
+          ).then((data) => ({ data, sha: '' }))
+        );
+      });
+
+      // (c) 최신 커밋 SHA로 고정한 raw (캐시 영향 없음)
+      jobs.push(
+        (async () => {
+          const refRes = await fetchWithTimeout(
+            `https://api.github.com/repos/${owner}/${repo}/commits/${encodeURIComponent(primary)}?t=${t}`,
+            { cache: 'no-store', headers: { Accept: 'application/vnd.github.sha' } }
+          );
+          if (!refRes.ok) throw new Error('commit lookup failed');
+          const sha = (await refRes.text()).trim();
+          if (!/^[a-f0-9]{40}$/i.test(sha)) throw new Error('bad sha');
+          const data = await fetchJsonCandidate(
+            `https://raw.githubusercontent.com/${owner}/${repo}/${sha}/data.json?t=${t}`
+          );
+          return { data, sha };
+        })()
+      );
+
+      const settled = await Promise.allSettled(jobs);
+      const ok = settled.filter((r) => r.status === 'fulfilled').map((r) => r.value);
+
+      if (ok.length === 0) {
+        // 마지막 수단: contents API
+        for (const b of branches) {
+          try {
+            const data = await fetchJsonCandidate(
+              `https://api.github.com/repos/${owner}/${repo}/contents/data.json?ref=${encodeURIComponent(b)}&t=${t}`,
+              { headers: { Accept: 'application/vnd.github.raw+json' } }
+            );
+            resolvedRemoteCommitSha = '';
+            return data;
+          } catch (e) {}
+        }
+        return null;
+      }
+
+      ok.sort((a, b) => (Date.parse(b.data.updatedAt) || 0) - (Date.parse(a.data.updatedAt) || 0));
+      resolvedRemoteCommitSha = ok[0].sha || '';
+      return ok[0].data;
+    }
+
+    async function applyRemoteIfNewer(payload, { force = false } = {}) {
+      if (!payload) return false;
+      const stamp = String(payload.updatedAt || '');
+      if (!force) {
+        // 토큰이 있는데 push 못 한 로컬 수정이 있으면 덮어쓰지 않음
+        if (isDirty() && getGithubConfig()) return false;
+        const localStamp = getRemoteStamp();
+        if (stamp && localStamp) {
+          const r = Date.parse(stamp) || 0;
+          const l = Date.parse(localStamp) || 0;
+          if (r < l) return false; // 오래된 CDN 캐시로 되돌아가지 않음
+          if (r === l && cdCollection.length > 0) return false; // 이미 최신
+        }
+      }
+      await applyLoadedPayload(payload, { markEdited: false });
+      if (stamp) setRemoteStamp(stamp);
+      return true;
+    }
+
+    async function loadInitialRemoteData({ showToastOnResult = false, force = false } = {}) {
+      lastRemoteSyncAt = Date.now();
       const ghCfg = getGithubConfig();
 
       if (ghCfg) {
-        updateGithubBadge('syncing');
+        updateGithubBadge('syncing', ghCfg);
         try {
           const remote = await fetchRemoteDataJsonFromApi(ghCfg);
           if (remote.exists && remote.data) {
-            await applyLoadedPayload(remote.data, { markEdited: true });
+            await applyRemoteIfNewer(remote.data, { force });
           }
           updateGithubBadge('connected', ghCfg);
-          return;
+          if (showToastOnResult) showToast(`GitHub에서 최신 컬렉션(${cdCollection.length}장)을 불러왔습니다.`);
+          return true;
         } catch (err) {
-          updateGithubBadge('error');
+          updateGithubBadge('error', ghCfg);
+          if (showToastOnResult) showToast(`동기화 오류: ${err.message} (공개 경로로 재시도합니다)`, 'error');
+          // 아래 공개 경로로 계속 진행
+        }
+      }
+
+      const repoInfo = getEffectiveRepoInfo();
+      if (repoInfo) {
+        const publicData = await fetchPublicRemoteDataJson(repoInfo);
+        if (publicData) {
+          await applyRemoteIfNewer(publicData, { force });
+          if (showToastOnResult) showToast(`최신 컬렉션(${cdCollection.length}장)을 불러왔습니다.`);
+          return true;
         }
       }
 
       try {
-        const res = await fetch(`./data.json?t=${Date.now()}`, { cache: 'no-store' });
-        if (res.ok) {
-          const parsed = await res.json();
-          await applyLoadedPayload(parsed, { markEdited: false });
-        }
-      } catch (err) {
-        // data.json 미존재 시 로컬 유지
+        const parsed = await fetchJsonCandidate(`./data.json?t=${Date.now()}`);
+        await applyRemoteIfNewer(parsed, { force });
+        if (showToastOnResult) showToast(`최신 컬렉션(${cdCollection.length}장)을 불러왔습니다.`);
+        return true;
+      } catch (err) {}
+
+      if (showToastOnResult) {
+        showToast('원격 저장소를 불러오지 못했습니다. 네트워크 또는 저장소 설정을 확인해 주세요.', 'error');
+      }
+      return false;
+    }
+
+    async function manualRefreshFromRemote() {
+      if (!isAdminUnlocked) return;
+      const icon = document.getElementById('manualRefreshIcon');
+      if (icon) icon.classList.add('animate-spin');
+      try {
+        await loadInitialRemoteData({ showToastOnResult: true, force: true });
+      } finally {
+        if (icon) icon.classList.remove('animate-spin');
       }
     }
 
     async function initArchive() {
+      captureRepoFromUrlQuery();
+
       const savedTitle = localStorage.getItem(STORAGE_KEYS.SITE_TITLE) || 'MY CD ARCHIVE';
       applySiteTitleToDom(savedTitle);
 
@@ -1955,12 +2228,41 @@
         updateGithubBadge('idle');
       }
 
-      await loadInitialRemoteData();
+      await loadInitialRemoteData({ showToastOnResult: false });
     }
 
     /* =========================================================================
-       7. GitHub 저장소 직접 동기화 (이미지 개별 WebP 분리 업로드 + 경량 data.json)
+7. GitHub 저장소 직접 동기화 (이미지 개별 WebP 분리 업로드 + 경량 data.json)
     ========================================================================= */
+    function normalizeGithubRepoInputs() {
+      const ownerEl = document.getElementById('ghOwnerInput');
+      const repoEl = document.getElementById('ghRepoInput');
+      if (!ownerEl || !repoEl) return;
+
+      let ownerVal = ownerEl.value.trim();
+      let repoVal = repoEl.value.trim();
+
+      const urlMatch = repoVal.match(/github\.com\/([^\/\s]+)\/([^\/\s#?]+)/i);
+      if (urlMatch) {
+        ownerVal = urlMatch[1];
+        repoVal = urlMatch[2].replace(/\.git$/i, '');
+      } else if (repoVal.includes('/')) {
+        const parts = repoVal.split('/').filter(Boolean);
+        if (parts.length >= 2) {
+          ownerVal = parts[0];
+          repoVal = parts[1].replace(/\.git$/i, '');
+        }
+      }
+
+      const ownerUrlMatch = ownerVal.match(/github\.com\/([^\/\s#?]+)/i);
+      if (ownerUrlMatch) {
+        ownerVal = ownerUrlMatch[1];
+      }
+
+      ownerEl.value = ownerVal;
+      repoEl.value = repoVal;
+    }
+
     function getGithubConfig() {
       try {
         const raw = localStorage.getItem(STORAGE_KEYS.GITHUB_CONFIG);
@@ -1974,9 +2276,7 @@
             token: String(cfg.token).trim(),
           };
         }
-      } catch (err) {
-        // ignore
-      }
+      } catch (err) {}
       return null;
     }
 
@@ -1988,6 +2288,14 @@
           repo: cfg.repo.trim(),
           branch: (cfg.branch || 'main').trim() || 'main',
           token: cfg.token.trim(),
+        })
+      );
+      localStorage.setItem(
+        STORAGE_KEYS.PUBLIC_REPO_CACHE,
+        JSON.stringify({
+          owner: cfg.owner.trim(),
+          repo: cfg.repo.trim(),
+          branch: (cfg.branch || 'main').trim() || 'main',
         })
       );
     }
@@ -2040,8 +2348,11 @@
 
     function buildSyncJsonPayload({ embedCachedImages = false } = {}) {
       const serializedCds = cdCollection.map((cd) => {
-        if (embedCachedImages && cd.image && !cd.image.startsWith('data:') && localImageCache[cd.id]) {
-          return { ...cd, image: localImageCache[cd.id] };
+        if (embedCachedImages && cd.image && !cd.image.startsWith('data:')) {
+          const cached = getCachedDataUrl(cd.id, cd.image);
+          if (cached) {
+            return { ...cd, image: cached };
+          }
         }
         return cd;
       });
@@ -2119,9 +2430,7 @@
             parsedData = JSON.parse(rawText);
           }
         }
-      } catch (rawErr) {
-        // Blob API로 자동 폴백
-      }
+      } catch (rawErr) {}
 
       if (!parsedData && fileSha) {
         const blobUrl = `https://api.github.com/repos/${owner}/${repo}/git/blobs/${encodeURIComponent(fileSha)}?t=${Date.now()}`;
@@ -2152,7 +2461,6 @@
       return { exists: true, sha: fileSha, size: fileSize, data: parsedData };
     }
 
-    // DataURL 이미지를 420px 고효율 투명 WebP로 최적화한 뒤 순수 Base64 및 확장자 반환
     async function prepareOptimizedImageAsset(dataUrl) {
       let targetUrl = dataUrl;
       if (estimateDataUrlBytes(targetUrl) > 95 * 1024) {
@@ -2195,6 +2503,12 @@
         return false;
       }
 
+      if (isGithubPushing) {
+        showToast('이미 GitHub 동기화가 진행 중입니다. 잠시만 기다려 주세요.');
+        return false;
+      }
+
+      isGithubPushing = true;
       updateGithubBadge('syncing', cfg);
       const owner = encodeURIComponent(cfg.owner.trim());
       const repo = encodeURIComponent(cfg.repo.trim());
@@ -2205,7 +2519,6 @@
       };
 
       try {
-        // 1. 기존 images/ 디렉터리 내 파일 SHA 목록 조회 (중복/덮어쓰기 처리용)
         const existingImageShas = {};
         try {
           const imgDirUrl = `https://api.github.com/repos/${owner}/${repo}/contents/images?ref=${encodeURIComponent(branch)}&t=${Date.now()}`;
@@ -2220,62 +2533,62 @@
               });
             }
           }
-        } catch (e) {
-          // images 폴더가 아직 없는 경우 무시
-        }
+        } catch (e) {}
 
-        // 2. data:image/ 상태인 이미지를 images/{cd.id}.webp 개별 파일로 분리 업로드
         let uploadedImageCount = 0;
+        const keepNames = new Set();
+
+        // 이미 상대경로로 올라가 있는 이미지는 유지 대상
+        cdCollection.forEach((cd) => {
+          if (cd && typeof cd.image === 'string' && cd.image.includes('images/') && !cd.image.startsWith('data:')) {
+            keepNames.add(cd.image.split('/').pop());
+          }
+        });
+
         for (let i = 0; i < cdCollection.length; i++) {
           const cd = cdCollection[i];
-          if (!cd || !cd.image || !cd.image.startsWith('data:image/')) {
-            continue;
-          }
+          if (!cd || !cd.image || !cd.image.startsWith('data:image/')) continue;
 
           const asset = await prepareOptimizedImageAsset(cd.image);
           if (!asset) continue;
 
-          const fileName = `${cd.id}.${asset.ext}`;
+          // 내용 해시 기반 파일명: 같은 이미지는 항상 같은 이름(재업로드 불필요), 다른 이미지는 항상 새 이름
+          const hash = (await sha256Hex(asset.base64)).slice(0, 12);
+          const fileName = `${cd.id}-${hash}.${asset.ext}`;
           const repoRelPath = `images/${fileName}`;
-          const putImgBody = {
-            message: `Upload disc artwork ${fileName}`,
-            content: asset.base64,
-            branch,
-          };
-          if (existingImageShas[fileName]) {
-            putImgBody.sha = existingImageShas[fileName];
+
+          if (!existingImageShas[fileName]) {
+            const imgPutRes = await fetchRetry(
+              `https://api.github.com/repos/${owner}/${repo}/contents/${repoRelPath}`,
+              {
+                method: 'PUT',
+                headers: { ...authHeaders, 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                  message: `Upload disc artwork ${fileName}`,
+                  content: asset.base64,
+                  branch,
+                }),
+              }
+            );
+            // 422: 이미 같은 파일이 존재하는 경우도 성공으로 간주
+            if (!imgPutRes.ok && imgPutRes.status !== 422) {
+              const errInfo = await imgPutRes.json().catch(() => ({}));
+              throw new Error(errInfo.message || `이미지 업로드 실패 (${fileName})`);
+            }
+            uploadedImageCount++;
           }
 
-          const imgPutUrl = `https://api.github.com/repos/${owner}/${repo}/contents/${repoRelPath}`;
-          const imgPutRes = await fetch(imgPutUrl, {
-            method: 'PUT',
-            headers: {
-              ...authHeaders,
-              'Content-Type': 'application/json',
-            },
-            body: JSON.stringify(putImgBody),
-          });
-
-          if (!imgPutRes.ok) {
-            const errInfo = await imgPutRes.json().catch(() => ({}));
-            throw new Error(errInfo.message || `이미지 업로드 실패 (${fileName})`);
-          }
-
-          // 로컬 캐시에는 원본 DataURL 보관, 컬렉션 경로는 경량 상대 경로로 전환
-          localImageCache[cd.id] = asset.dataUrl;
-          cdCollection[i] = {
-            ...cd,
-            image: `./${repoRelPath}`,
-          };
-          uploadedImageCount++;
+          keepNames.add(fileName);
+          const newRelSrc = `./${repoRelPath}`;
+          setCachedDataUrl(cd.id, asset.dataUrl, newRelSrc);
+          cdCollection[i] = { ...cd, image: newRelSrc };
         }
 
-        if (uploadedImageCount > 0) {
+        if (uploadedImageCount > 0 || cdCollection.some((c) => c.image && c.image.startsWith('./images/'))) {
           await saveCdsToStorage({ markEdited: true });
           renderCdGrid();
         }
 
-        // 3. 경량화된 data.json 업로드
         let existingSha = null;
         const dirUrl = `https://api.github.com/repos/${owner}/${repo}/contents/?ref=${encodeURIComponent(branch)}&t=${Date.now()}`;
         const dirRes = await fetch(dirUrl, { cache: 'no-store', headers: authHeaders });
@@ -2314,6 +2627,28 @@
           throw new Error(errData.message || `GitHub 저장 실패 (${putRes.status})`);
         }
 
+        const putResult = await putRes.json().catch(() => null);
+        if (putResult && putResult.commit && putResult.commit.sha) {
+          resolvedRemoteCommitSha = putResult.commit.sha;
+        }
+
+        // data.json 커밋이 끝난 뒤에만, 교체된 옛 이미지를 정리
+        try {
+          const ownIds = cdCollection.map((c) => c.id);
+          for (const [name, sha] of Object.entries(existingImageShas)) {
+            if (keepNames.has(name)) continue;
+            if (!ownIds.some((id) => name.startsWith(`${id}-`) || name.startsWith(`${id}.`))) continue;
+            await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/images/${name}`, {
+              method: 'DELETE',
+              headers: { ...authHeaders, 'Content-Type': 'application/json' },
+              body: JSON.stringify({ message: `Remove replaced artwork ${name}`, sha, branch }),
+            }).catch(() => {});
+          }
+        } catch (e) {}
+
+        clearDirty();
+        try { setRemoteStamp(JSON.parse(jsonContent).updatedAt); } catch (e) {}
+
         updateGithubBadge('connected', cfg);
         updateStorageStatsBadge();
         if (showSuccessToast) {
@@ -2325,16 +2660,18 @@
         updateGithubBadge('error', cfg);
         showToast(`GitHub 동기화 오류: ${err.message}`, 'error');
         return false;
+      } finally {
+        isGithubPushing = false;
       }
     }
 
     function openGithubModal() {
       if (!isAdminUnlocked) return;
-      const cfg = getGithubConfig();
+      const cfg = getGithubConfig() || getEffectiveRepoInfo();
       document.getElementById('ghOwnerInput').value = cfg ? cfg.owner : '';
       document.getElementById('ghRepoInput').value = cfg ? cfg.repo : '';
       document.getElementById('ghBranchInput').value = cfg ? cfg.branch : 'main';
-      document.getElementById('ghTokenInput').value = cfg ? cfg.token : '';
+      document.getElementById('ghTokenInput').value = cfg && cfg.token ? cfg.token : '';
       document.getElementById('ghTokenInput').type = 'password';
       document.getElementById('ghTokenToggleBtn').textContent = '보기';
       setGithubModalMessage('');
@@ -2357,10 +2694,60 @@
       }
     }
 
+    function downloadConfiguredHtmlFile() {
+      normalizeGithubRepoInputs();
+      const owner = document.getElementById('ghOwnerInput').value.trim();
+      const repo = document.getElementById('ghRepoInput').value.trim();
+      const branch = document.getElementById('ghBranchInput').value.trim() || 'main';
+      if (!owner || !repo) {
+        setGithubModalMessage('먼저 GitHub 아이디와 저장소 이름을 입력해 주세요.', true);
+        return;
+      }
+      const safeOwner = owner.replace(/['"\\]/g, '');
+      const safeRepo = repo.replace(/['"\\]/g, '');
+      const safeBranch = branch.replace(/['"\\]/g, '') || 'main';
+
+      // 현재 열린 모달과 관리자 툴바 상태를 초기화한 깨끗한 복제본으로 HTML 생성
+      const clonedRoot = document.documentElement.cloneNode(true);
+      clonedRoot.querySelectorAll('.modal-backdrop').forEach((el) => el.classList.remove('is-open'));
+      const clonedBar = clonedRoot.querySelector('#adminControlBar');
+      if (clonedBar) clonedBar.classList.add('hidden');
+      const clonedBadge = clonedRoot.querySelector('#adminStatusBadge');
+      if (clonedBadge) {
+        clonedBadge.classList.remove('sm:inline-flex');
+        clonedBadge.classList.add('hidden');
+      }
+      const clonedShowcase = clonedRoot.querySelector('#cdShowcaseContainer');
+      if (clonedShowcase) clonedShowcase.innerHTML = '';
+      const clonedToasts = clonedRoot.querySelector('#toastContainer');
+      if (clonedToasts) clonedToasts.innerHTML = '';
+      const clonedGhToken = clonedRoot.querySelector('#ghTokenInput');
+      if (clonedGhToken) clonedGhToken.setAttribute('value', '');
+
+      let fullHtml = '<!DOCTYPE html>\n' + clonedRoot.outerHTML;
+      fullHtml = fullHtml.replace(
+        /const DEFAULT_GITHUB_REPO = \{[\s\S]*?\};/,
+        `const DEFAULT_GITHUB_REPO = {\n      owner: '${safeOwner}',\n      repo: '${safeRepo}',\n      branch: '${safeBranch}',\n    };`
+      );
+
+      const blob = new Blob([fullHtml], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'index.html';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast('저장소 주소가 내장된 깨끗한 index.html 파일이 다운로드되었습니다.');
+      setGithubModalMessage('다운로드 완료! 이 index.html 파일을 다른 기기에서 열거나 GitHub 저장소에 올리면 모든 뷰어와 에디터가 자동으로 최신 컬렉션을 불러옵니다.');
+    }
+
     async function handleGithubConnectAndSave(event) {
       event.preventDefault();
       if (!isAdminUnlocked) return;
 
+      normalizeGithubRepoInputs();
       const owner = document.getElementById('ghOwnerInput').value.trim();
       const repo = document.getElementById('ghRepoInput').value.trim();
       const branch = document.getElementById('ghBranchInput').value.trim() || 'main';
@@ -2385,13 +2772,17 @@
 
         if (remote.exists && remote.data) {
           const hasEditedLocally = localStorage.getItem(STORAGE_KEYS.HAS_USER_EDITED) === '1';
-          if (!hasEditedLocally) {
-            await applyLoadedPayload(remote.data, { markEdited: true });
+          const isOnlyDefaultSamples =
+            cdCollection.length > 0 &&
+            cdCollection.every((c) => String(c.id || '').startsWith('sample-cd-'));
+
+          if (!hasEditedLocally || isOnlyDefaultSamples) {
+            await applyLoadedPayload(remote.data, { markEdited: false });
             const sizeLabel = remote.size ? ` (${formatByteSize(remote.size)})` : '';
             setGithubModalMessage(`연결 성공! 저장소의 기존 data.json${sizeLabel} 컬렉션(${cdCollection.length}장)을 불러왔습니다.`);
             showToast('GitHub 연결 및 기존 컬렉션 불러오기 완료!');
           } else {
-            setGithubModalMessage('연결 성공! 아래 [지금 GitHub에 즉시 저장 (Push)]을 누르면 이미지가 images/ 폴더로 분리되어 초경량으로 저장됩니다.');
+            setGithubModalMessage('연결 성공! 저장소의 최신 데이터를 가져오려면 [GitHub에서 최신 불러오기 (Pull)]를, 현재 기기 내용을 올리려면 [지금 GitHub에 즉시 저장 (Push)]을 눌러주세요.');
             showToast('GitHub 저장소 연결이 저장되었습니다.');
           }
         } else {
@@ -2442,7 +2833,8 @@
           setGithubModalMessage('저장소에 아직 data.json 파일이 없습니다. 먼저 [Push]로 저장해 주세요.', true);
           return;
         }
-        await applyLoadedPayload(remote.data, { markEdited: true });
+        await applyLoadedPayload(remote.data, { markEdited: false });
+        setRemoteStamp(remote.data.updatedAt); clearDirty();
         updateGithubBadge('connected', cfg);
         const sizeLabel = remote.size ? ` · ${formatByteSize(remote.size)}` : '';
         setGithubModalMessage(`GitHub에서 최신 컬렉션(${cdCollection.length}장${sizeLabel})을 성공적으로 불러왔습니다.`);
@@ -2465,7 +2857,7 @@
     }
 
     /* =========================================================================
-       8. 관리자 인증 및 잠금/해제 UI 제어
+8. 관리자 인증 및 잠금/해제 UI 제어
     ========================================================================= */
     function updateAdminUI() {
       const btnIcon = document.getElementById('adminBtnIcon');
@@ -2545,7 +2937,7 @@
     }
 
     /* =========================================================================
-       9. 메인 쇼케이스 렌더링 (연도별 구분 레이아웃 & 전체 그리드), 검색 및 정렬
+9. 메인 쇼케이스 렌더링 (연도별 구분 레이아웃 & 전체 그리드), 검색 및 정렬
     ========================================================================= */
     function setShelfViewMode(mode) {
       shelfViewMode = mode === 'all' ? 'all' : 'yearly';
@@ -2591,7 +2983,7 @@
               type="button"
               onclick="event.stopPropagation(); openFormModal('${safeId}')"
               title="수정"
-              class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-white/95 border border-hairline text-ink shadow-xs hover:bg-stoneSoft"
+              class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-white/95 border border-hairline text-ink shadow-sm hover:bg-stoneSoft"
             >
               수정
             </button>
@@ -2612,7 +3004,6 @@
         >
           ${adminQuickButtons}
 
-          <!-- 네모 박스 없이 투명 배경 CD가 떠 있는 쇼케이스 디스플레이 -->
           <div class="cd-disc-wrapper w-40 h-40 sm:w-48 sm:h-48 lg:w-52 lg:h-52 flex items-center justify-center p-1">
             <img
               src="${escapeHtml(resolvedSrc)}"
@@ -2746,7 +3137,7 @@
     }
 
     /* =========================================================================
-       10. CD 상세 미리보기 모달 & 멀티 디스크(DISC 1 / DISC 2) 트랙 리스트
+10. CD 상세 미리보기 모달 & 멀티 디스크(DISC 1 / DISC 2) 트랙 리스트
     ========================================================================= */
     function openDetailModal(cdId) {
       const cd = cdCollection.find((item) => item.id === cdId);
@@ -2759,7 +3150,7 @@
       isDetailSpinning = false;
       const discImg = document.getElementById('detailDiscImg');
       discImg.classList.remove('disc-spinning');
-      discImg.dataset.fallbackAttempted = '0';
+      discImg.dataset.tried = '[]';
       document.getElementById('toggleSpinLabel').textContent = '디스크 회전하기';
 
       discImg.onerror = () => handleCdImageError(discImg, cd.id);
@@ -2969,7 +3360,7 @@
     }
 
     /* =========================================================================
-       11. CD 추가 / 수정 모달 & 420px 고효율 투명 WebP 압축 / 픽셀라이징 / 일괄 최적화
+11. CD 추가 / 수정 모달 & 420px 고효율 투명 WebP 압축 / 픽셀라이징 / 일괄 최적화
     ========================================================================= */
     function updatePixelateButtonUI() {
       const btn = document.getElementById('pixelateImageBtn');
@@ -2978,7 +3369,7 @@
 
       if (isFormImagePixelated) {
         btn.className =
-          'inline-flex items-center gap-1.5 px-3 py-2 rounded-full text-xs font-bold bg-ink text-white hover:bg-ink/85 border border-ink transition-colors shadow-2xs';
+          'inline-flex items-center gap-1.5 px-3 py-2 rounded-full text-xs font-bold bg-ink text-white hover:bg-ink/85 border border-ink transition-colors shadow-sm';
         label.textContent = '픽셀화 ON';
       } else {
         btn.className =
@@ -3015,12 +3406,26 @@
         document.getElementById('cdReviewInput').value = cd.review || '';
 
         const resolvedSrc = resolveCdImageSrc(cd);
-        formOriginalImageSrc = localImageCache[cd.id] || resolvedSrc;
+        formOriginalImageSrc = getCachedDataUrl(cd.id, cd.image) || resolvedSrc;
 
         const previewImg = document.getElementById('formImagePreview');
-        previewImg.dataset.fallbackAttempted = '0';
+        previewImg.dataset.tried = '[]';
         previewImg.onerror = () => handleCdImageError(previewImg, cd.id);
         previewImg.src = resolvedSrc;
+
+        // GitHub 저장소 상대경로(./images/...)인 경우 백그라운드에서 DataURL을 확보해 픽셀화/자르기가 즉시 작동하도록 준비
+        if (cd.image && String(cd.image).includes('images/') && !formOriginalImageSrc.startsWith('data:')) {
+          fetchGithubImageAsDataUrl(cd.image, cd.id).then((dataUrl) => {
+            if (dataUrl && document.getElementById('editCdId').value === cd.id) {
+              formOriginalImageSrc = dataUrl;
+              const bytes = estimateDataUrlBytes(dataUrl);
+              if (bytes > 0) {
+                compInfoEl.textContent = `현재 이미지 용량: ${formatByteSize(bytes)}`;
+                compInfoEl.classList.remove('hidden');
+              }
+            }
+          });
+        }
 
         const isExternalHttpUrl =
           typeof cd.image === 'string' &&
@@ -3187,26 +3592,71 @@
       });
     }
 
-    function reprocessFormImageFromBase({
+    async function resolveSafeBaseSrcForCanvas(baseSrc) {
+      if (!baseSrc || baseSrc.startsWith('data:')) {
+        return baseSrc;
+      }
+
+      const editId = document.getElementById('editCdId').value;
+      if (editId) {
+        const cd = cdCollection.find((item) => item.id === editId);
+        if (cd && cd.image && String(cd.image).includes('images/')) {
+          const fetched = await fetchGithubImageAsDataUrl(cd.image, cd.id);
+          if (fetched) {
+            formOriginalImageSrc = fetched;
+            return fetched;
+          }
+        }
+      }
+
+      // 일반 외부/원격 이미지도 fetch(mode: 'cors')로 먼저 DataURL 변환 시도 (브라우저 비-CORS 캐시 회피)
+      try {
+        const sep = baseSrc.includes('?') ? '&' : '?';
+        const res = await fetch(`${baseSrc}${sep}_cors=${Date.now()}`, {
+          mode: 'cors',
+          cache: 'no-store',
+        });
+        if (res.ok) {
+          const blob = await res.blob();
+          const dataUrl = await new Promise((resolve) => {
+            const reader = new FileReader();
+            reader.onload = () => resolve(reader.result);
+            reader.onerror = () => resolve('');
+            reader.readAsDataURL(blob);
+          });
+          if (typeof dataUrl === 'string' && dataUrl.startsWith('data:image/')) {
+            formOriginalImageSrc = dataUrl;
+            return dataUrl;
+          }
+        }
+      } catch (e) {}
+
+      return baseSrc;
+    }
+
+    async function reprocessFormImageFromBase({
       beforeBytes = null,
       overridePixelate = null,
       onSuccess = null,
       onError = null,
     } = {}) {
-      const baseSrc = formOriginalImageSrc || document.getElementById('formImagePreview').src;
-      if (!baseSrc) return;
+      const rawBaseSrc = formOriginalImageSrc || document.getElementById('formImagePreview').src;
+      if (!rawBaseSrc) return;
 
+      const baseSrc = await resolveSafeBaseSrcForCanvas(rawBaseSrc);
       const applyCircularMask = document.getElementById('autoCircularMaskCheckbox').checked;
       const applyPixelate = overridePixelate !== null ? overridePixelate : isFormImagePixelated;
       const resolvedBeforeBytes =
-        beforeBytes !== null
+        beforeBytes !== null && beforeBytes > 0
           ? beforeBytes
           : lastUploadedRawFile
             ? lastUploadedRawFile.size || 0
             : estimateDataUrlBytes(baseSrc);
 
       const img = new Image();
-      img.crossOrigin = 'anonymous';
+      if (!baseSrc.startsWith('data:')) {
+        img.crossOrigin = 'anonymous';
+      }
       img.onload = function () {
         try {
           const result = renderImageElementToCompressedDataUrl(img, {
@@ -3238,7 +3688,6 @@
       const naturalW = img.naturalWidth || img.width || maxSize;
       const naturalH = img.naturalHeight || img.height || maxSize;
 
-      // 1단계: 픽셀화 옵션 활성 시 60×60 블록 평균 샘플링 후 최근접 이웃 보간으로 확대
       let drawSource = img;
       if (pixelate) {
         const aspect = naturalW / Math.max(1, naturalH);
@@ -3254,7 +3703,6 @@
         smallCtx.clearRect(0, 0, smallW, smallH);
         smallCtx.drawImage(img, 0, 0, smallW, smallH);
 
-        // 투명 배경 CD 이미지의 테두리가 반투명 얼룩으로 번지지 않도록 알파 임계값 정리
         try {
           const imgData = smallCtx.getImageData(0, 0, smallW, smallH);
           const pixels = imgData.data;
@@ -3262,9 +3710,7 @@
             pixels[i] = pixels[i] < 115 ? 0 : 255;
           }
           smallCtx.putImageData(imgData, 0, 0);
-        } catch (e) {
-          // 보안 제한 시 무시
-        }
+        } catch (e) {}
 
         const pixelCanvas = document.createElement('canvas');
         if (naturalW >= naturalH) {
@@ -3285,7 +3731,6 @@
         drawSource = pixelCanvas;
       }
 
-      // 2단계: 원형 CD 마스킹 또는 420px 비율 리사이징
       let targetW = drawSource.naturalWidth || drawSource.width || maxSize;
       let targetH = drawSource.naturalHeight || drawSource.height || maxSize;
 
@@ -3401,10 +3846,14 @@
       try {
         for (let i = 0; i < cdCollection.length; i++) {
           const cd = cdCollection[i];
-          const sourceDataUrl =
+          let sourceDataUrl =
             cd.image && cd.image.startsWith('data:image/')
               ? cd.image
-              : localImageCache[cd.id] || '';
+              : getCachedDataUrl(cd.id, cd.image) || '';
+
+          if (!sourceDataUrl && cd.image && String(cd.image).includes('images/')) {
+            sourceDataUrl = await fetchGithubImageAsDataUrl(cd.image, cd.id);
+          }
 
           if (!sourceDataUrl || !sourceDataUrl.startsWith('data:image/')) {
             continue;
@@ -3431,7 +3880,7 @@
           });
 
           if (compressed && compressed.bytes > 0 && compressed.bytes < beforeBytes) {
-            localImageCache[cd.id] = compressed.dataUrl;
+            setCachedDataUrl(cd.id, compressed.dataUrl, '');
             cdCollection[i] = {
               ...cd,
               image: compressed.dataUrl,
@@ -3461,7 +3910,6 @@
           );
         }
 
-        // GitHub 연결 시 images/ 폴더로 분리 업로드해 data.json 크기 즉시 절감
         await pushDataJsonToGithub({ silentIfUnconfigured: true });
       } finally {
         btn.disabled = false;
@@ -3470,7 +3918,7 @@
     }
 
     /* =========================================================================
-       12. 폼 내부 추천곡 편집기 (트랙번호 직접 입력 & 멀티 디스크 지원)
+12. 폼 내부 추천곡 편집기 (트랙번호 직접 입력 & 멀티 디스크 지원)
     ========================================================================= */
     function renderFormTrackEditor() {
       const container = document.getElementById('formTrackListContainer');
@@ -3713,6 +4161,7 @@
           let finalImage = existingCd.image;
           if (urlInput) {
             finalImage = urlInput;
+            delete localImageCache[editId];
           } else if (previewSrc.startsWith('data:image/')) {
             finalImage = previewSrc;
           }
@@ -3754,7 +4203,7 @@
     }
 
     /* =========================================================================
-       13. 사이트 설정 모달 (타이틀 & 관리자 비밀번호 변경)
+13. 사이트 설정 모달 (타이틀 & 관리자 비밀번호 변경)
     ========================================================================= */
     function openSiteSettingsModal() {
       if (!isAdminUnlocked) return;
@@ -3777,6 +4226,7 @@
       if (!newTitle) return;
       applySiteTitleToDom(newTitle);
       showToast('아카이브 타이틀이 저장되었습니다.');
+      markDirty();
       await pushDataJsonToGithub({ silentIfUnconfigured: true });
     }
 
@@ -3806,11 +4256,12 @@
       document.getElementById('newPasswordInput').value = '';
       document.getElementById('confirmPasswordInput').value = '';
       showToast('관리자 비밀번호가 변경되었습니다.');
+      markDirty();
       await pushDataJsonToGithub({ silentIfUnconfigured: true });
     }
 
     /* =========================================================================
-       14. 커스텀 삭제 확인 모달 (alert/confirm 대체)
+14. 커스텀 삭제 확인 모달
     ========================================================================= */
     function openConfirmModal(title, message, onConfirm) {
       document.getElementById('confirmModalTitle').textContent = title;
@@ -3830,7 +4281,7 @@
     }
 
     /* =========================================================================
-       15. JSON 백업 다운로드 및 복원 (백업 시 로컬 캐시 이미지 포함)
+15. JSON 백업 다운로드 및 복원
     ========================================================================= */
     function downloadCollectionJson() {
       if (!isAdminUnlocked) return;
@@ -3877,7 +4328,7 @@
     }
 
     /* =========================================================================
-       16. 토스트 알림 & 전역 키보드(ESC) 이벤트
+16. 토스트 알림, 탭/페이지 복귀 자동 동기화 & 전역 키보드(ESC) 이벤트
     ========================================================================= */
     function showToast(message, type = 'info') {
       const container = document.getElementById('toastContainer');
@@ -3905,6 +4356,18 @@
         }, 300);
       }, 3400);
     }
+
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible' && Date.now() - lastRemoteSyncAt > 60000) {
+        loadInitialRemoteData({ showToastOnResult: false });
+      }
+    });
+
+    window.addEventListener('pageshow', (event) => {
+      if (event.persisted) {
+        loadInitialRemoteData({ showToastOnResult: false });
+      }
+    });
 
     document.addEventListener('keydown', (event) => {
       if (event.key === 'Escape') {
