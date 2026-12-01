@@ -2,8 +2,35 @@
   "archiveTitle": "SOOZ ARCHIVE",
   "passwordHash": "fab2eab9e28a774aa23c4097968c7e25ab9d973d98112e249db0669166278c04",
   "wheelImage": "./images/wheel-cd-39eb54d3b0cc.png",
-  "updatedAt": "2026-12-01T13:47:36.614Z",
+  "updatedAt": "2026-12-01T13:53:49.921Z",
   "cds": [
+    {
+      "id": "cd-1796133226842-7vh2",
+      "title": "24: How to find true love and happiness",
+      "artist": "혁오",
+      "releaseDate": "2018-05-31",
+      "purchaseDate": "2026-03",
+      "rating": 4.5,
+      "review": "졸업한 해에 혁오 Graduation 라이브를 들을 줄은 몰랐지\n여기서 라이브로 들을 때 가장 맛있는 곡은 Citizen Kaned입니다",
+      "tags": [],
+      "tracks": [
+        {
+          "number": "1",
+          "title": "Graduation",
+          "duration": "4:13",
+          "rating": 4.5,
+          "isFavorite": false
+        },
+        {
+          "number": "4",
+          "title": "Citizen Kane",
+          "duration": "3:29",
+          "rating": 5,
+          "isFavorite": true
+        }
+      ],
+      "image": "./images/cd-1796133226842-7vh2-e3f0a87c9aea.png"
+    },
     {
       "id": "cd-1796132852800-1o1t",
       "title": "23",
