@@ -2,8 +2,35 @@
   "archiveTitle": "SOOZ ARCHIVE",
   "passwordHash": "fab2eab9e28a774aa23c4097968c7e25ab9d973d98112e249db0669166278c04",
   "wheelImage": "./images/wheel-cd-39eb54d3b0cc.png",
-  "updatedAt": "2026-12-01T13:54:48.289Z",
+  "updatedAt": "2026-12-01T14:00:09.319Z",
   "cds": [
+    {
+      "id": "cd-1796133605557-4dej",
+      "title": "사랑으로",
+      "artist": "혁오",
+      "releaseDate": "2020-01-30",
+      "purchaseDate": "2026-03",
+      "rating": 5,
+      "review": "New born의 존재만으로 이 앨범은 완벽합니다\n거기에는 항상 감동이 있습니다... 내가 어떤 무드일지라도",
+      "tags": [],
+      "tracks": [
+        {
+          "number": "1",
+          "title": "Help",
+          "duration": "5:23",
+          "rating": 4.5,
+          "isFavorite": false
+        },
+        {
+          "number": "2",
+          "title": "New born",
+          "duration": "8:45",
+          "rating": 5,
+          "isFavorite": true
+        }
+      ],
+      "image": "./images/cd-1796133605557-4dej-56b9d817d9ee.png"
+    },
     {
       "id": "cd-1796133226842-7vh2",
       "title": "24: How to find true love and happiness",
