@@ -2,7 +2,7 @@
   "archiveTitle": "SOOZ ARCHIVE",
   "passwordHash": "fab2eab9e28a774aa23c4097968c7e25ab9d973d98112e249db0669166278c04",
   "wheelImage": "./images/wheel-cd-39eb54d3b0cc.png",
-  "updatedAt": "2026-12-01T14:10:59.674Z",
+  "updatedAt": "2026-12-01T14:12:05.060Z",
   "cds": [
     {
       "id": "cd-1796134128424-d9d9",
@@ -59,6 +59,13 @@
           "number": "3",
           "title": "Antenna",
           "duration": "3:24",
+          "rating": 4.5,
+          "isFavorite": false
+        },
+        {
+          "number": "7",
+          "title": "Aaaannnnteeeeennnaaaaaa",
+          "duration": "6:50",
           "rating": 4.5,
           "isFavorite": false
         }
