@@ -2,7 +2,7 @@
   "archiveTitle": "SOOZ ARCHIVE",
   "passwordHash": "fab2eab9e28a774aa23c4097968c7e25ab9d973d98112e249db0669166278c04",
   "wheelImage": "./images/wheel-cd-39eb54d3b0cc.png",
-  "updatedAt": "2026-12-01T13:53:49.921Z",
+  "updatedAt": "2026-12-01T13:54:15.213Z",
   "cds": [
     {
       "id": "cd-1796133226842-7vh2",
@@ -44,21 +44,21 @@
         {
           "number": "2",
           "title": "Tokyo Inn",
-          "duration": "",
+          "duration": "3:28",
           "rating": 4.5,
           "isFavorite": true
         },
         {
           "number": "5",
           "title": "2002WorldCup",
-          "duration": "",
+          "duration": "3:11",
           "rating": 4.5,
           "isFavorite": false
         },
         {
           "number": "12",
           "title": "Surf boy",
-          "duration": "",
+          "duration": "4:11",
           "rating": 4.5,
           "isFavorite": false
         }
