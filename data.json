@@ -2,8 +2,35 @@
   "archiveTitle": "SOOZ ARCHIVE",
   "passwordHash": "fab2eab9e28a774aa23c4097968c7e25ab9d973d98112e249db0669166278c04",
   "wheelImage": "./images/wheel-cd-39eb54d3b0cc.png",
-  "updatedAt": "2026-12-01T14:12:05.060Z",
+  "updatedAt": "2026-12-01T14:15:34.420Z",
   "cds": [
+    {
+      "id": "cd-1796134530637-h4jf",
+      "title": "CATNIP",
+      "artist": "ADOY",
+      "releaseDate": "2017-05-17",
+      "purchaseDate": "2026-05",
+      "rating": 3.5,
+      "review": "이 앨범 커버가 주는 형용할 수 없는 향수가 있음...",
+      "tags": [],
+      "tracks": [
+        {
+          "number": "1",
+          "title": "Grace",
+          "duration": "4:05",
+          "rating": 4.5,
+          "isFavorite": true
+        },
+        {
+          "number": "6",
+          "title": "San Francisco",
+          "duration": "3:57",
+          "rating": 4,
+          "isFavorite": false
+        }
+      ],
+      "image": "./images/cd-1796134530637-h4jf-35c9b3d2af8e.png"
+    },
     {
       "id": "cd-1796134128424-d9d9",
       "title": "POWER ANDRE 99",
