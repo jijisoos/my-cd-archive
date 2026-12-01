@@ -2,8 +2,91 @@
   "archiveTitle": "SOOZ ARCHIVE",
   "passwordHash": "fab2eab9e28a774aa23c4097968c7e25ab9d973d98112e249db0669166278c04",
   "wheelImage": "./images/wheel-cd-39eb54d3b0cc.png",
-  "updatedAt": "2026-12-01T14:26:01.311Z",
+  "updatedAt": "2026-12-01T14:33:13.152Z",
   "cds": [
+    {
+      "id": "cd-1796135588572-6dz5",
+      "title": "MONKEY HOTEL",
+      "artist": "잔나비",
+      "releaseDate": "2016-08-04",
+      "purchaseDate": "2026-04",
+      "rating": 5,
+      "review": "사실 제가 머무르는 잔나비는 영원히 이 앨범에 있습니다.\n10년만 일찍 태어나서 이때 공연을 갔어야만 해...",
+      "tags": [],
+      "tracks": [
+        {
+          "number": "1",
+          "title": "GOODNIGHT(INTRO)",
+          "duration": "1:08",
+          "rating": 4.5,
+          "isFavorite": false
+        },
+        {
+          "number": "2",
+          "title": "뜨거운 여름밤은 가고 남은 건 볼품없지만",
+          "duration": "4:03",
+          "rating": 5,
+          "isFavorite": true
+        },
+        {
+          "number": "3",
+          "title": "SURPRISE!",
+          "duration": "3:22",
+          "rating": 4,
+          "isFavorite": false
+        },
+        {
+          "number": "4",
+          "title": "WISH",
+          "duration": "3:49",
+          "rating": 5,
+          "isFavorite": true
+        },
+        {
+          "number": "5",
+          "title": "THE SECRET OF HARD ROCK",
+          "duration": "3:16",
+          "rating": 5,
+          "isFavorite": true
+        },
+        {
+          "number": "6",
+          "title": "HONG KONG",
+          "duration": "3:37",
+          "rating": 4,
+          "isFavorite": false
+        },
+        {
+          "number": "7",
+          "title": "꿈나라 별나라",
+          "duration": "2:43",
+          "rating": 4.5,
+          "isFavorite": false
+        },
+        {
+          "number": "8",
+          "title": "JUNGLE",
+          "duration": "3:09",
+          "rating": 4.5,
+          "isFavorite": false
+        },
+        {
+          "number": "9",
+          "title": "MONKEY HOTEL(FINALE)",
+          "duration": "2:00",
+          "rating": 4.5,
+          "isFavorite": false
+        },
+        {
+          "number": "10",
+          "title": "왕눈이 왈츠(BONUS TRACK)",
+          "duration": "2:17",
+          "rating": 4,
+          "isFavorite": false
+        }
+      ],
+      "image": "./images/cd-1796135588572-6dz5-544725012c73.png"
+    },
     {
       "id": "cd-1796135157344-h5fs",
       "title": "잔나비 소곡집 II: 초록을거머쥔우리는",
