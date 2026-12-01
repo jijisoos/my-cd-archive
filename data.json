@@ -2,7 +2,7 @@
   "archiveTitle": "SOOZ ARCHIVE",
   "passwordHash": "fab2eab9e28a774aa23c4097968c7e25ab9d973d98112e249db0669166278c04",
   "wheelImage": "./images/wheel-cd-39eb54d3b0cc.png",
-  "updatedAt": "2026-12-01T13:35:47.048Z",
+  "updatedAt": "2026-12-01T13:38:02.295Z",
   "cds": [
     {
       "id": "cd-1796040602588-assn",
@@ -214,7 +214,7 @@
       "releaseDate": "2002-02-26",
       "purchaseDate": "2024-03",
       "rating": 3.5,
-      "review": "때는 18살 콜로라도 어학연수 시절... 강가로 향하던 차에서 흘러나온 게 기억이 납니다 그때 먹은 마시멜로우 들어간 코코아가 아직도 그리움",
+      "review": "때는 18살 콜로라도 어학연수 시절... 어느 강가로 향하던 차에서 흘러나온 게 기억이 납니다 그때 먹은 마시멜로우 들어간 코코아가 아직도 그리움 \n\n돈노와이가 너무 인생 음악이라 CD는 샀지만 아직 전곡을 느끼진 못해서 별점이 좀 깎았습니...",
       "image": "./images/cd-1796007038495-iwyb-4ce7b70e84ba.png",
       "tracks": [
         {
@@ -238,7 +238,8 @@
           "rating": 4,
           "isFavorite": false
         }
-      ]
+      ],
+      "tags": []
     },
     {
       "id": "sample-cd-1",
