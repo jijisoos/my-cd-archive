@@ -2,7 +2,7 @@
   "archiveTitle": "SOOZ ARCHIVE",
   "passwordHash": "fab2eab9e28a774aa23c4097968c7e25ab9d973d98112e249db0669166278c04",
   "wheelImage": "./images/wheel-cd-39eb54d3b0cc.png",
-  "updatedAt": "2026-12-01T14:08:52.183Z",
+  "updatedAt": "2026-12-01T14:10:59.674Z",
   "cds": [
     {
       "id": "cd-1796134128424-d9d9",
@@ -11,7 +11,7 @@
       "releaseDate": "2023-12-20",
       "purchaseDate": "2026-04",
       "rating": 4.5,
-      "review": "아직 이만큼 센세이셔널했던 앨범이 없음...\n음악도 이 밴드 자체도",
+      "review": "자각할 새도 없이 감금 상태에서 벗어났다\n내 꿈은 무엇인가? 생존에 바빠 잊었다\n\n아직 이만큼 센세이셔널한 앨범이 없음... 음악도 이 밴드도",
       "tags": [],
       "tracks": [
         {
@@ -19,20 +19,20 @@
           "title": "On Black",
           "duration": "4:07",
           "rating": 4,
-          "isFavorite": true
+          "isFavorite": false
         },
         {
           "number": "3",
           "title": "Juxtaposition",
           "duration": "4:12",
           "rating": 4.5,
-          "isFavorite": false
+          "isFavorite": true
         },
         {
           "number": "4",
-          "title": "Machineboy공.",
-          "duration": "",
-          "rating": 4,
+          "title": "Machineboy空",
+          "duration": "9:24",
+          "rating": 4.5,
           "isFavorite": false
         }
       ],
