@@ -2,7 +2,7 @@
   "archiveTitle": "SOOZ ARCHIVE",
   "passwordHash": "fab2eab9e28a774aa23c4097968c7e25ab9d973d98112e249db0669166278c04",
   "wheelImage": "./images/wheel-cd-39eb54d3b0cc.png",
-  "updatedAt": "2026-12-01T13:38:02.295Z",
+  "updatedAt": "2026-12-01T13:38:09.770Z",
   "cds": [
     {
       "id": "cd-1796040602588-assn",
@@ -248,7 +248,7 @@
       "releaseDate": "2016-07-13",
       "purchaseDate": "2024-03",
       "rating": 4.5,
-      "review": "중학생 때 엄마에게 졸라 처음 스트리밍 서비스를 구독하고 곧장 이끌려 들었던 앨범… 제 최애는 여전히 Good Together입니다",
+      "review": "중학생 때 엄마에게 졸라 처음 스트리밍 서비스를 구독하고 곧장 이끌려 들었던 앨범… \n제 최애는 여전히 Good Together입니다",
       "image": "./images/sample-cd-1-7ef0d394bdf7.png",
       "tracks": [
         {
@@ -286,7 +286,8 @@
           "rating": 4,
           "isFavorite": false
         }
-      ]
+      ],
+      "tags": []
     }
   ]
 }
