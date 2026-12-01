@@ -2,8 +2,49 @@
   "archiveTitle": "SOOZ ARCHIVE",
   "passwordHash": "fab2eab9e28a774aa23c4097968c7e25ab9d973d98112e249db0669166278c04",
   "wheelImage": "./images/wheel-cd-39eb54d3b0cc.png",
-  "updatedAt": "2026-12-01T14:18:38.537Z",
+  "updatedAt": "2026-12-01T14:26:01.311Z",
   "cds": [
+    {
+      "id": "cd-1796135157344-h5fs",
+      "title": "잔나비 소곡집 II: 초록을거머쥔우리는",
+      "artist": "잔나비",
+      "releaseDate": "2022-05-10",
+      "purchaseDate": "2026-04",
+      "rating": 5,
+      "review": "저의 5월입니다.\n\n코로나가 잠잠해지고 대학 축제가 돌아오던 2022년...\n대학 축제에서 처음으로 잔나비의 무대를 실제로 봤고 그 이후로 이렇게 되어버릴 운명이었던 거쬬.",
+      "tags": [],
+      "tracks": [
+        {
+          "number": "1",
+          "title": "레이디버드",
+          "duration": "3:27",
+          "rating": 4.5,
+          "isFavorite": false
+        },
+        {
+          "number": "2",
+          "title": "초록을거머쥔우리는",
+          "duration": "3:24",
+          "rating": 5,
+          "isFavorite": true
+        },
+        {
+          "number": "3",
+          "title": "여름가을겨울 봄.",
+          "duration": "3:02",
+          "rating": 4,
+          "isFavorite": false
+        },
+        {
+          "number": "4",
+          "title": "슬픔이여안녕",
+          "duration": "3:56",
+          "rating": 5,
+          "isFavorite": true
+        }
+      ],
+      "image": "./images/cd-1796135157344-h5fs-0da0db726caf.png"
+    },
     {
       "id": "cd-1796134715340-tkli",
       "title": "LOVE",
