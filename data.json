@@ -2,8 +2,42 @@
   "archiveTitle": "SOOZ ARCHIVE",
   "passwordHash": "fab2eab9e28a774aa23c4097968c7e25ab9d973d98112e249db0669166278c04",
   "wheelImage": "./images/wheel-cd-39eb54d3b0cc.png",
-  "updatedAt": "2026-12-01T14:04:17.233Z",
+  "updatedAt": "2026-12-01T14:08:52.183Z",
   "cds": [
+    {
+      "id": "cd-1796134128424-d9d9",
+      "title": "POWER ANDRE 99",
+      "artist": "실리카겔",
+      "releaseDate": "2023-12-20",
+      "purchaseDate": "2026-04",
+      "rating": 4.5,
+      "review": "아직 이만큼 센세이셔널했던 앨범이 없음...\n음악도 이 밴드 자체도",
+      "tags": [],
+      "tracks": [
+        {
+          "number": "1",
+          "title": "On Black",
+          "duration": "4:07",
+          "rating": 4,
+          "isFavorite": true
+        },
+        {
+          "number": "3",
+          "title": "Juxtaposition",
+          "duration": "4:12",
+          "rating": 4.5,
+          "isFavorite": false
+        },
+        {
+          "number": "4",
+          "title": "Machineboy공.",
+          "duration": "",
+          "rating": 4,
+          "isFavorite": false
+        }
+      ],
+      "image": "./images/cd-1796134128424-d9d9-e2222805f6f2.png"
+    },
     {
       "id": "cd-1796133853948-3sjn",
       "title": "AAA",
