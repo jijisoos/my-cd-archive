@@ -2,7 +2,7 @@
   "archiveTitle": "SOOZ ARCHIVE",
   "passwordHash": "fab2eab9e28a774aa23c4097968c7e25ab9d973d98112e249db0669166278c04",
   "wheelImage": "./images/wheel-cd-39eb54d3b0cc.png",
-  "updatedAt": "2026-12-01T13:54:15.213Z",
+  "updatedAt": "2026-12-01T13:54:48.289Z",
   "cds": [
     {
       "id": "cd-1796133226842-7vh2",
@@ -29,7 +29,7 @@
           "isFavorite": true
         }
       ],
-      "image": "./images/cd-1796133226842-7vh2-e3f0a87c9aea.png"
+      "image": "./images/cd-1796133226842-7vh2-652c3e34d561.png"
     },
     {
       "id": "cd-1796132852800-1o1t",
