@@ -2,8 +2,42 @@
   "archiveTitle": "SOOZ ARCHIVE",
   "passwordHash": "fab2eab9e28a774aa23c4097968c7e25ab9d973d98112e249db0669166278c04",
   "wheelImage": "./images/wheel-cd-39eb54d3b0cc.png",
-  "updatedAt": "2026-12-01T13:38:22.263Z",
+  "updatedAt": "2026-12-01T13:47:36.614Z",
   "cds": [
+    {
+      "id": "cd-1796132852800-1o1t",
+      "title": "23",
+      "artist": "혁오",
+      "releaseDate": "2017-04-24",
+      "purchaseDate": "2026-03",
+      "rating": 4,
+      "review": "살다살다무슨이런일이...괜히연거푸연기만뻐끔뻐끔...\n왜인지 요즘 느끼기 시작한 앨범",
+      "tags": [],
+      "tracks": [
+        {
+          "number": "2",
+          "title": "Tokyo Inn",
+          "duration": "",
+          "rating": 4.5,
+          "isFavorite": true
+        },
+        {
+          "number": "5",
+          "title": "2002WorldCup",
+          "duration": "",
+          "rating": 4.5,
+          "isFavorite": false
+        },
+        {
+          "number": "12",
+          "title": "Surf boy",
+          "duration": "",
+          "rating": 4.5,
+          "isFavorite": false
+        }
+      ],
+      "image": "./images/cd-1796132852800-1o1t-a55ab105c8f0.png"
+    },
     {
       "id": "cd-1796040602588-assn",
       "title": "Climbers",
