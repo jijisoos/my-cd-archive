@@ -2,8 +2,35 @@
   "archiveTitle": "SOOZ ARCHIVE",
   "passwordHash": "fab2eab9e28a774aa23c4097968c7e25ab9d973d98112e249db0669166278c04",
   "wheelImage": "./images/wheel-cd-39eb54d3b0cc.png",
-  "updatedAt": "2026-12-01T14:15:34.420Z",
+  "updatedAt": "2026-12-01T14:18:38.537Z",
   "cds": [
+    {
+      "id": "cd-1796134715340-tkli",
+      "title": "LOVE",
+      "artist": "ADOY",
+      "releaseDate": "2018-06-14",
+      "purchaseDate": "2026-05",
+      "rating": 4.5,
+      "review": "앨범커버가주는형용할수없는향수22...",
+      "tags": [],
+      "tracks": [
+        {
+          "number": "2",
+          "title": "Young",
+          "duration": "3:37",
+          "rating": 4.5,
+          "isFavorite": true
+        },
+        {
+          "number": "3",
+          "title": "Bike",
+          "duration": "3:44",
+          "rating": 4,
+          "isFavorite": false
+        }
+      ],
+      "image": "./images/cd-1796134715340-tkli-8c98f66598e5.png"
+    },
     {
       "id": "cd-1796134530637-h4jf",
       "title": "CATNIP",
