@@ -2,8 +2,42 @@
   "archiveTitle": "SOOZ ARCHIVE",
   "passwordHash": "fab2eab9e28a774aa23c4097968c7e25ab9d973d98112e249db0669166278c04",
   "wheelImage": "./images/wheel-cd-39eb54d3b0cc.png",
-  "updatedAt": "2026-12-01T14:33:13.152Z",
+  "updatedAt": "2026-12-01T14:45:37.203Z",
   "cds": [
+    {
+      "id": "cd-1796136332612-75il",
+      "title": "사운드 오브 뮤직 pt.1",
+      "artist": "잔나비",
+      "releaseDate": "2025-04-28",
+      "purchaseDate": "2025-05",
+      "rating": 3.5,
+      "review": "Juno 덕분에 0.5점 더 드립니다 \n\n굉장히 엥스러운 앨범이었습니다... 무려 4년 만의 정규라서 기대를 많이 한 탓일까요 아니요... 이건 저의 탓이 아닙니다 아주 슬픈 사연이 있습니다 잔나비에게서 잔나비가 빠져버린 듯한 느낌이랄까요 \n\n무지개를 더이상 좇지 않는다는 것부터 이미 날 떠난 거야\n됐어... 나 혼자서도 찾을 수 있어",
+      "tags": [],
+      "tracks": [
+        {
+          "number": "2",
+          "title": "FLASH",
+          "duration": "3:13",
+          "rating": 4,
+          "isFavorite": false
+        },
+        {
+          "number": "3",
+          "title": "Juno! 무지개 좌표를 알려줘!",
+          "duration": "1:36",
+          "rating": 5,
+          "isFavorite": true
+        },
+        {
+          "number": "4",
+          "title": "모든 소년 소녀들2: 무지개",
+          "duration": "4:56",
+          "rating": 4.5,
+          "isFavorite": false
+        }
+      ],
+      "image": "./images/cd-1796136332612-75il-ace6a8f9948b.png"
+    },
     {
       "id": "cd-1796135588572-6dz5",
       "title": "MONKEY HOTEL",
