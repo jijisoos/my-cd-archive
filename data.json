@@ -1,9 +1,441 @@
 {
   "archiveTitle": "SOOZ ARCHIVE",
   "passwordHash": "fab2eab9e28a774aa23c4097968c7e25ab9d973d98112e249db0669166278c04",
-  "wheelImage": "./images/wheel-cd-39eb54d3b0cc.png",
-  "updatedAt": "2026-12-01T14:45:37.203Z",
+  "wheelImage": "./images/wheel-cd-dd9c6039ce37.webp",
+  "updatedAt": "2026-12-03T05:54:36.468Z",
   "cds": [
+    {
+      "id": "cd-1796274996421-x6xf",
+      "title": "Sweat & Stardust",
+      "artist": "잔나비",
+      "releaseDate": "2026-10-23",
+      "purchaseDate": "2026-10",
+      "rating": 4.5,
+      "review": "2026년 콘서트 때 나눠 준 CD입니다... 두 번 출석해서 두 장 있다는 사실\n주로 요새 안에서 합주했던 녹음본과 전설의 '퐁네프'가 실려 있는 앨범\n\n더 놀라운 건 아직 재생을 안 해 봤다는 사실 ^_^\n재생해 보고 추천곡 달러 올게요",
+      "tags": [],
+      "tracks": [],
+      "image": "./images/cd-1796274996421-x6xf-9c4f112a7d4d.webp"
+    },
+    {
+      "id": "cd-1796274456554-dt6d",
+      "title": "Dvořák: Symphonies Nos. 4 & 8",
+      "artist": "Dvořák",
+      "releaseDate": "1990-03-15",
+      "purchaseDate": "2026-03",
+      "rating": 3.5,
+      "review": "동묘 레코드샵 갔다가 주인 아저씨가 리뷰 쓰고 무료 CD 받아가라고 하셔서\n클알못이 표지만 보고 골라 온 CD... 드보르작의 앨범입니다 아직 많이 못 들어 봤어요",
+      "tags": [],
+      "tracks": [],
+      "image": "./images/cd-1796274456554-dt6d-b3652bbb2726.webp"
+    },
+    {
+      "id": "cd-1796274150886-d06c",
+      "title": "맛(Hot Sauce)",
+      "artist": "NCT DREAM",
+      "releaseDate": "2021-05-10",
+      "purchaseDate": "2026-11",
+      "rating": 4.5,
+      "review": "어쩌면 내 기준 K-POP 앨범 TOP 5에 드는 앨범이 아닐지\n정우띠니 집 놀러갔다가 두 장 있다고 한 장 주심 ㅎㅎ 감사합니당",
+      "tags": [],
+      "tracks": [
+        {
+          "number": "2",
+          "title": "Diggity",
+          "duration": "3:29",
+          "rating": 4,
+          "isFavorite": false
+        },
+        {
+          "number": "7",
+          "title": "ANL",
+          "duration": "3:45",
+          "rating": 4.5,
+          "isFavorite": false
+        },
+        {
+          "number": "8",
+          "title": "주인공 (Irreplaceable)",
+          "duration": "3:24",
+          "rating": 5,
+          "isFavorite": true
+        }
+      ],
+      "image": "./images/cd-1796274150886-d06c-35ed58b80dda.webp"
+    },
+    {
+      "id": "cd-1796273871381-cfrs",
+      "title": "Time is Not Yours",
+      "artist": "세이수미",
+      "releaseDate": "2025-04-30",
+      "purchaseDate": "2026-10",
+      "rating": 4,
+      "review": "펜타포트에서 처음 만나서 오직 펜타포트에서 만남을 이어가는 중\n그래서 나에게 세이수미는 늘 여름임",
+      "tags": [],
+      "tracks": [
+        {
+          "number": "2",
+          "title": "Vacation",
+          "duration": "4:17",
+          "rating": 5,
+          "isFavorite": true
+        },
+        {
+          "number": "4",
+          "title": "Mexico",
+          "duration": "4:09",
+          "rating": 4,
+          "isFavorite": false
+        }
+      ],
+      "image": "./images/cd-1796273871381-cfrs-06d28fb9c285.webp"
+    },
+    {
+      "id": "cd-1796273626619-evq4",
+      "title": "가장 보통의 존재",
+      "artist": "언니네 이발관",
+      "releaseDate": "2008-08-08",
+      "purchaseDate": "2026-10",
+      "rating": 4.5,
+      "review": "마음이... 싱숭생숭밍숭맹숭하다",
+      "tags": [],
+      "tracks": [
+        {
+          "number": "2",
+          "title": "너는 악마가 되어가고 있는가?",
+          "duration": "4:56",
+          "rating": 4.5,
+          "isFavorite": false
+        },
+        {
+          "number": "5",
+          "title": "의외의 사실",
+          "duration": "5:03",
+          "rating": 4,
+          "isFavorite": false
+        },
+        {
+          "number": "8",
+          "title": "인생은 금물",
+          "duration": "4:09",
+          "rating": 5,
+          "isFavorite": true
+        }
+      ],
+      "image": "./images/cd-1796273626619-evq4-8de5d21370c9.webp"
+    },
+    {
+      "id": "cd-1796273312641-8mts",
+      "title": "개화",
+      "artist": "AKMU",
+      "releaseDate": "2026-04-07",
+      "purchaseDate": "2026-12",
+      "rating": 4.5,
+      "review": "졸업 직후 물리적·심리적 창문이 점점 닫히던 시기\n제 창문을 두드린 앨범입니다 싱거워도 좋아요!",
+      "tags": [],
+      "tracks": [
+        {
+          "number": "2",
+          "title": "봄 색깔",
+          "duration": "3:10",
+          "rating": 4.5,
+          "isFavorite": false
+        },
+        {
+          "number": "5",
+          "title": "햇빛 bless you",
+          "duration": "3:51",
+          "rating": 5,
+          "isFavorite": true
+        },
+        {
+          "number": "6",
+          "title": "Tent",
+          "duration": "2:30",
+          "rating": 4,
+          "isFavorite": false
+        },
+        {
+          "number": "11",
+          "title": "얼룩",
+          "duration": "3:02",
+          "rating": 4,
+          "isFavorite": false
+        }
+      ],
+      "image": "./images/cd-1796273312641-8mts-9da9e06478f9.webp"
+    },
+    {
+      "id": "cd-1796273025912-vydj",
+      "title": "orientation",
+      "artist": "jisokuryClub",
+      "releaseDate": "2022-10-23",
+      "purchaseDate": "2026-05",
+      "rating": 5,
+      "review": "단 한 곡도 뺄 수 없음... 종일 이 네 곡만 들어도 좋아요",
+      "tags": [],
+      "tracks": [
+        {
+          "number": "1",
+          "title": "If You Say So",
+          "duration": "5:18",
+          "rating": 5,
+          "isFavorite": true
+        },
+        {
+          "number": "2",
+          "title": "Take On",
+          "duration": "3:19",
+          "rating": 4.5,
+          "isFavorite": false
+        },
+        {
+          "number": "3",
+          "title": "Then Tonight",
+          "duration": "3:53",
+          "rating": 4.5,
+          "isFavorite": false
+        },
+        {
+          "number": "4",
+          "title": "Falling Down",
+          "duration": "3:54",
+          "rating": 5,
+          "isFavorite": true
+        }
+      ],
+      "image": "./images/cd-1796273025912-vydj-e47561c23b77.webp"
+    },
+    {
+      "id": "cd-1796272687411-y8xl",
+      "title": "Dirty Dancing OST",
+      "artist": "Various Artists",
+      "releaseDate": "1987-09-24",
+      "purchaseDate": "2026-04",
+      "rating": 4,
+      "review": "올드팝 CD를 더 모으고 싶네요",
+      "tags": [],
+      "tracks": [
+        {
+          "number": "2",
+          "title": "Be My Baby",
+          "duration": "2:39",
+          "rating": 4.5,
+          "isFavorite": false
+        },
+        {
+          "number": "3",
+          "title": "Stay",
+          "duration": "1:34",
+          "rating": 4,
+          "isFavorite": false
+        },
+        {
+          "number": "6",
+          "title": "Yes",
+          "duration": "3:18",
+          "rating": 4,
+          "isFavorite": true
+        }
+      ],
+      "image": "./images/cd-1796272687411-y8xl-319e0eb9f149.webp"
+    },
+    {
+      "id": "cd-1796272072499-cep6",
+      "title": "XSCAPE Deluxe Edition",
+      "artist": "Michael Jackson",
+      "releaseDate": "2014-05-21",
+      "purchaseDate": "2026-03",
+      "rating": 4.5,
+      "review": "겨울에 듣는 마잭의 맛을 아시나요\n모르신다면 이제부터 알아가시긔",
+      "tags": [],
+      "tracks": [
+        {
+          "number": "1",
+          "title": "Love Never Felt So Good",
+          "duration": "3:55",
+          "rating": 5,
+          "isFavorite": true
+        },
+        {
+          "number": "3",
+          "title": "Loving You",
+          "duration": "3:15",
+          "rating": 4.5,
+          "isFavorite": false
+        },
+        {
+          "number": "4",
+          "title": "A Place With No Name",
+          "duration": "5:35",
+          "rating": 4,
+          "isFavorite": false
+        }
+      ],
+      "image": "./images/cd-1796272072499-cep6-554da96c7f86.webp"
+    },
+    {
+      "id": "cd-1796271622382-6jli",
+      "title": "Ballad of You",
+      "artist": "실리카겔",
+      "releaseDate": "2026-08-20",
+      "purchaseDate": "2026-09",
+      "rating": 4,
+      "review": "전체적으로 멜라토닌 88mg 먹고 꾸는 꿈 같네요",
+      "tags": [],
+      "tracks": [
+        {
+          "number": "1",
+          "title": "Dr. BOB",
+          "duration": "3:09",
+          "rating": 4.5,
+          "isFavorite": false
+        },
+        {
+          "number": "2",
+          "title": "Melatoin 88mg",
+          "duration": "3:01",
+          "rating": 4.5,
+          "isFavorite": true
+        },
+        {
+          "number": "9",
+          "title": "Postpink",
+          "duration": "3:53",
+          "rating": 4.5,
+          "isFavorite": false
+        }
+      ],
+      "image": "./images/cd-1796271622382-6jli-694e45f23326.webp"
+    },
+    {
+      "id": "cd-1796271429442-fl4c",
+      "title": "Pure sun",
+      "artist": "실리카겔",
+      "releaseDate": "2015-08-21",
+      "purchaseDate": "2026-09",
+      "rating": 4.5,
+      "review": "순태양... 달사막...",
+      "tags": [],
+      "tracks": [
+        {
+          "number": "2",
+          "title": "hrm",
+          "duration": "4:53",
+          "rating": 4,
+          "isFavorite": false
+        },
+        {
+          "number": "4",
+          "title": "sister",
+          "duration": "4:48",
+          "rating": 5,
+          "isFavorite": true
+        }
+      ],
+      "image": "./images/cd-1796271429442-fl4c-793cd99f76e6.webp"
+    },
+    {
+      "id": "cd-1796271256423-we2d",
+      "title": "SiO2.nH2O",
+      "artist": "실리카겔",
+      "releaseDate": "2017-11-07",
+      "purchaseDate": "2026-09",
+      "rating": 4.5,
+      "review": "제가 아직도 그린내 라이브를 못 들으셨다면 믿으시겠습니까?\n실리카겔 당신들은 그린내를 잊으신 겁니까?",
+      "tags": [],
+      "tracks": [
+        {
+          "number": "2",
+          "title": "Ttukbang-gil",
+          "duration": "3:29",
+          "rating": 4.5,
+          "isFavorite": true
+        },
+        {
+          "number": "5",
+          "title": "NEO SOUL",
+          "duration": "4:18",
+          "rating": 4.5,
+          "isFavorite": false
+        },
+        {
+          "number": "6",
+          "title": "Grinnae",
+          "duration": "5:01",
+          "rating": 4,
+          "isFavorite": false
+        }
+      ],
+      "image": "./images/cd-1796271256423-we2d-6327059bdf01.webp"
+    },
+    {
+      "id": "cd-1796185521741-ic5k",
+      "title": "Silica Gel",
+      "artist": "실리카겔",
+      "releaseDate": "2016-10-12",
+      "purchaseDate": "2026-09",
+      "rating": 4.5,
+      "review": "Pupilla는 제 실리카겔 최애곡입니...\n2025 콘서트 때 들었던 라이브를 잊을 수 없어 제발 다시 셋리에 넣어 주겐니\n\n이 앨범 버전의 Sister는 다른 곡들과 어우러지는 맛이 있긴 하지만 Pure sun의 sister는 못 이김",
+      "tags": [],
+      "tracks": [
+        {
+          "number": "2",
+          "title": "Pupilla",
+          "duration": "4:20",
+          "rating": 5,
+          "isFavorite": true
+        },
+        {
+          "number": "3",
+          "title": "Everybody Does",
+          "duration": "4:54",
+          "rating": 4.5,
+          "isFavorite": false
+        },
+        {
+          "number": "4",
+          "title": "Lover",
+          "duration": "3:36",
+          "rating": 4,
+          "isFavorite": false
+        }
+      ],
+      "image": "./images/cd-1796185521741-ic5k-c2bfd3b66a17.webp"
+    },
+    {
+      "id": "cd-1796184589031-uzdv",
+      "title": "비적응",
+      "artist": "새소년",
+      "releaseDate": "2020-02-18",
+      "purchaseDate": "2026-06",
+      "rating": 4.5,
+      "review": "첫눈이 오면 꺼내 들을 앨범\n'눈'을 이길 곡은 없지만 엉덩이 어케 참는데",
+      "tags": [],
+      "tracks": [
+        {
+          "number": "5",
+          "title": "엉",
+          "duration": "3:02",
+          "rating": 4.5,
+          "isFavorite": false
+        },
+        {
+          "number": "6",
+          "title": "덩",
+          "duration": "3:39",
+          "rating": 4.5,
+          "isFavorite": true
+        },
+        {
+          "number": "7",
+          "title": "이",
+          "duration": "2:58",
+          "rating": 4.5,
+          "isFavorite": false
+        }
+      ],
+      "image": "./images/cd-1796184589031-uzdv-e6240f444dba.webp"
+    },
     {
       "id": "cd-1796136332612-75il",
       "title": "사운드 오브 뮤직 pt.1",
